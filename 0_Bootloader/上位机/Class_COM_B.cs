@@ -2327,8 +2327,6 @@ End:
 
             text = System.Text.Encoding.Default.GetString(data, 0, len);
 
-            Form_main.Text_script_insert(text);
-
             return RES_em.RES_Ok;
         }
 

@@ -219,9 +219,6 @@ namespace 移动机器人上位机
             /* 串口初始化 */
             serialPort_init();
 
-            /* 右下角图片 */
-            pictureBox_demo.Image = System.Drawing.Image.FromFile("./image/充电logo.ico");
-            pictureBox_demo.SizeMode = PictureBoxSizeMode.StretchImage;
 
             /* 开机启动项 */
             string boot_run = File_read_text("./param/boot_run.ini");
@@ -417,9 +414,9 @@ namespace 移动机器人上位机
                 this.Invoke(new Action(() =>
                 {
                     foreach (var port in added)
-                        Text_script_insert($"Insert {port}\r\n");
+                        textBox_接收_add($"Insert {port}\r\n");
                     foreach (var port in removed)
-                        Text_script_insert($"Remove {port}\r\n");
+                        textBox_接收_add($"Remove {port}\r\n");
 
                     button_扫描串口_Click(null, null);
                 }));
@@ -663,96 +660,6 @@ namespace 移动机器人上位机
             return frame;
         }
 
-        /************************************************************************
-         * 文本框中插入字符串
-         ************************************************************************/
-        public static void Text_script_insert(string text)
-        {
-            string s = Text_script.Text;        /* 备注：若 Text_script 报错，请在 Text_script 定义前加 static */
-            int idx = Text_script.SelectionStart;
-            s = s.Insert(idx, text);
-
-            Text_script.Text = s;
-            Text_script.SelectionStart = idx + text.Length;
-            Text_script.Focus();
-        }
-
-        /*******************************************************************************************************
-         * 模式 控制
-         *****************************************************************************************************/
-        private void bt_run_mode_Click(object sender, EventArgs e)
-        {
-            string p = "Pag_load(";
-            p += comboBox_模式.Text;
-            p += ")\r";
-            Text_script_insert(p);
-
-            byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
-            Com_B_send_pack(My_Role, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
-        }
-
-        private void bt_run_sys_Click(object sender, EventArgs e)
-        {
-            string p = "";
-            p += comboBox_sys.Text;
-            p += "\r";
-            Text_script_insert(p);
-
-            byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
-            Com_B_send_pack(My_Role, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
-        }
-
-        private void bt_set_start_up_Click(object sender, EventArgs e)
-        {
-            string p = "";
-            p += "set_start_up(";
-            p += comboBox_set_start_up.SelectedIndex.ToString();
-            p += ");\r";
-
-            Text_script_insert(p);
-
-            byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
-            Com_B_send_pack(My_Role, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
-        }
-
-        private void bt_小游戏_Click(object sender, EventArgs e)
-        {
-            string[] arg = { "Pag_Game_Snake_eat"                ,
-                            "Pag_Game_CarRace"                   ,
-                            "Pag_Game_Fruit"                     ,
-                            "Pag_Rmt_Piano"                      ,
-                            "Pag_demo"                      ,
-                            "Pag_demo"                      ,
-                            "Pag_demo"                      ,
-                            "Pag_demo"                      ,
-                            "Pag_demo"                      ,
-                            "Pag_demo"                      ,
-                            "Pag_demo"                      ,
-                            "Pag_demo"                      ,
-                            "Pag_demo"                      ,
-                            };
-
-            string p = "Pag_load(";
-            p += arg[comboBox_小游戏.SelectedIndex] + ")\r";
-
-            Text_script_insert(p);
-
-            byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
-            Com_B_send_pack(My_Role, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
-        }
-
-
-        private void bt_程序指令_Click(object sender, EventArgs e)
-        {
-            string p = "";
-            p += "prog_add(";
-            p += (comboBox_程序指令.SelectedIndex + 1).ToString();
-            p += ");\r";
-            Text_script_insert(p);
-
-            byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
-            Com_B_send_pack(My_Role, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
-        }
 
         /*
          * 菜单栏-打开
@@ -770,10 +677,9 @@ namespace 移动机器人上位机
                 FileName = OFD.FileName;
                 StreamReader f_script = new StreamReader(FileName);
                 string content;
-                Text_script.Text = "";
                 while ((content = f_script.ReadLine()) != null)
                 {
-                    Text_script.Text += content.ToString() + "\r\n";
+                    textBox_接收_add(content.ToString() + "\r\n");
                 }
             }
         }
@@ -796,9 +702,9 @@ namespace 移动机器人上位机
                 {
                     using (StreamWriter sw = new StreamWriter(SFD.FileName))
                     {
-                        sw.WriteLineAsync(Text_script.Text);
+                        //sw.WriteLineAsync(Text_script.Text);
                     }
-                    ShowLog("保存成功");
+                    ShowLog("保存??成功??");
                 }
                 catch
                 {
@@ -838,17 +744,6 @@ namespace 移动机器人上位机
             Form_set_boot_run w = new Form_set_boot_run();
             w.Show();
         }
-
-        /*
-         * 程序内容改变后，状态栏显示程序长度
-         */
-        private void Text_script_TextChanged(object sender, EventArgs e)
-        {
-            // 程序长度
-            tSS_Label_byte.Text = Text_script.Text.Length.ToString();
-        }
-
-
 
         private void c语言编程CToolStripMenuItem_Click(object sender, EventArgs e)
         {

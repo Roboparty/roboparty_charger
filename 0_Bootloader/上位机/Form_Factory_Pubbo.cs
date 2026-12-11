@@ -648,8 +648,6 @@ namespace 移动机器人上位机
             string p = "";
             p += "audio_play(people_hello);\r";
 
-            Form_main.Text_script_insert(p);
-
             byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
             Com_B_send_pack(Role_em.Role_PC_USB, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
         }
@@ -658,8 +656,6 @@ namespace 移动机器人上位机
         {
             string p = "";
             p += "audio_play(music_bubble);\r";
-
-            Form_main.Text_script_insert(p);
 
             byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
             Com_B_send_pack(Role_em.Role_PC_USB, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
@@ -885,8 +881,6 @@ namespace 移动机器人上位机
             string p = "";
             p += "BLE_Enable\r";
 
-            Form_main.Text_script_insert(p);
-
             byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
             Com_B_send_pack(Role_em.Role_PC_USB, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
         }
@@ -895,8 +889,6 @@ namespace 移动机器人上位机
         {
             string p = "";
             p += "ASR_Enable\r";
-
-            Form_main.Text_script_insert(p);
 
             byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
             Com_B_send_pack(Role_em.Role_PC_USB, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
@@ -908,8 +900,6 @@ namespace 移动机器人上位机
             string p = "";
             p += "Teach_Enable\r";
 
-            Form_main.Text_script_insert(p);
-
             byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
             Com_B_send_pack(Role_em.Role_PC_USB, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
 
@@ -919,8 +909,6 @@ namespace 移动机器人上位机
         {
             string p = "";
             p += "audio_vol\r";
-
-            Form_main.Text_script_insert(p);
 
             byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
             Com_B_send_pack(Role_em.Role_PC_USB, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
@@ -1014,8 +1002,6 @@ namespace 移动机器人上位机
             p += 终点.X.ToString() + ",";
             p += 终点.Y.ToString() + ");\r";
 
-            Form_main.Text_script_insert(p);
-
             byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
             Com_B_send_pack(Role_em.Role_PC_USB, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);
         }
@@ -1043,8 +1029,6 @@ namespace 移动机器人上位机
             p += "car_ga(";
             p += 角度.ToString();  // 行驶方式
             p += ");\r";
-
-            Form_main.Text_script_insert(p);
 
             byte[] byteArray = System.Text.Encoding.Default.GetBytes(p);
             Com_B_send_pack(Role_em.Role_PC_USB, Role_em.Role_Robot, CMD_em.CMD_text, byteArray, byteArray.Length);

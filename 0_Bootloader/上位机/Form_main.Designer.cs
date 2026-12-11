@@ -88,19 +88,9 @@
             关于AToolStripMenuItem = new ToolStripMenuItem();
             tabPage_主机调试 = new TabPage();
             groupBox_cmd_program = new GroupBox();
-            comboBox_程序指令 = new ComboBox();
-            bt_程序指令 = new Button();
-            comboBox_小游戏 = new ComboBox();
-            bt_小游戏 = new Button();
-            comboBox_sys = new ComboBox();
-            bt_run_sys = new Button();
-            comboBox_模式 = new ComboBox();
-            bt_run_mode = new Button();
             pictureBox_demo = new PictureBox();
             TabCont = new TabControl();
             timer_com_open = new System.Windows.Forms.Timer(components);
-            Text_script = new RichTextBox();
-            groupBox2 = new GroupBox();
             groupBox3.SuspendLayout();
             statusStrip.SuspendLayout();
             menuStrip.SuspendLayout();
@@ -108,7 +98,6 @@
             groupBox_cmd_program.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox_demo).BeginInit();
             TabCont.SuspendLayout();
-            groupBox2.SuspendLayout();
             SuspendLayout();
             // 
             // groupBox3
@@ -579,14 +568,6 @@
             // 
             // groupBox_cmd_program
             // 
-            groupBox_cmd_program.Controls.Add(comboBox_程序指令);
-            groupBox_cmd_program.Controls.Add(bt_程序指令);
-            groupBox_cmd_program.Controls.Add(comboBox_小游戏);
-            groupBox_cmd_program.Controls.Add(bt_小游戏);
-            groupBox_cmd_program.Controls.Add(comboBox_sys);
-            groupBox_cmd_program.Controls.Add(bt_run_sys);
-            groupBox_cmd_program.Controls.Add(comboBox_模式);
-            groupBox_cmd_program.Controls.Add(bt_run_mode);
             groupBox_cmd_program.Controls.Add(pictureBox_demo);
             groupBox_cmd_program.Location = new Point(11, 10);
             groupBox_cmd_program.Margin = new Padding(6, 5, 6, 5);
@@ -596,94 +577,6 @@
             groupBox_cmd_program.TabIndex = 4;
             groupBox_cmd_program.TabStop = false;
             groupBox_cmd_program.Text = "指令";
-            // 
-            // comboBox_程序指令
-            // 
-            comboBox_程序指令.FormattingEnabled = true;
-            comboBox_程序指令.Items.AddRange(new object[] { "1档", "2档", "3档", "前进", "后退", "左转", "右转", "掉头", "开始巡线", "停止巡线", "路口左转", "路口右转", "巡线到路口", "左电机正转", "左电机反转", "右电机正转", "右电机反转", "抬头", "低头", "红色", "绿色", "蓝色", "黄色", "紫色", "青色", "灯光开", "灯光关", "你好", "欢迎", "谢谢", "请多关照", "再见", "口哨声", "鸭子", "鸟", "马蹄", "羊", "猫", "狗", "牛", "恐龙", "公鸡", "飞机起飞", "直升机起飞", "汽车启动", "坦克开炮", "循环开始", "循环结束", "循环直到", "等待直到", "有障碍", "无障碍", "等待1s", "随机数", "数字1", "数字2", "数字3", "数字4", "数字5", "数字6", "数字7", "数字8", "数字9", "数字10" });
-            comboBox_程序指令.Location = new Point(193, 184);
-            comboBox_程序指令.Margin = new Padding(6, 5, 6, 5);
-            comboBox_程序指令.Name = "comboBox_程序指令";
-            comboBox_程序指令.Size = new Size(275, 36);
-            comboBox_程序指令.TabIndex = 64;
-            comboBox_程序指令.Text = "前进";
-            // 
-            // bt_程序指令
-            // 
-            bt_程序指令.Location = new Point(15, 184);
-            bt_程序指令.Margin = new Padding(6, 5, 6, 5);
-            bt_程序指令.Name = "bt_程序指令";
-            bt_程序指令.Size = new Size(165, 41);
-            bt_程序指令.TabIndex = 63;
-            bt_程序指令.Text = "程序指令";
-            bt_程序指令.UseVisualStyleBackColor = true;
-            bt_程序指令.Click += bt_程序指令_Click;
-            // 
-            // comboBox_小游戏
-            // 
-            comboBox_小游戏.FormattingEnabled = true;
-            comboBox_小游戏.Items.AddRange(new object[] { "贪吃蛇", "赛车", "水果机", "遥控钢琴", "遥控架子鼓（未实现）", "打地鼠（未实现）", "飞机大作战（未实现）", "2048（未实现）", "拼图（未实现）", "水排序（未实现）", "打砖块（未实现）", "跳跳向上（未实现）" });
-            comboBox_小游戏.Location = new Point(193, 132);
-            comboBox_小游戏.Margin = new Padding(6, 5, 6, 5);
-            comboBox_小游戏.Name = "comboBox_小游戏";
-            comboBox_小游戏.Size = new Size(275, 36);
-            comboBox_小游戏.TabIndex = 62;
-            comboBox_小游戏.Text = "贪吃蛇";
-            // 
-            // bt_小游戏
-            // 
-            bt_小游戏.Location = new Point(15, 132);
-            bt_小游戏.Margin = new Padding(6, 5, 6, 5);
-            bt_小游戏.Name = "bt_小游戏";
-            bt_小游戏.Size = new Size(165, 41);
-            bt_小游戏.TabIndex = 61;
-            bt_小游戏.Text = "小游戏";
-            bt_小游戏.UseVisualStyleBackColor = true;
-            bt_小游戏.Click += bt_小游戏_Click;
-            // 
-            // comboBox_sys
-            // 
-            comboBox_sys.FormattingEnabled = true;
-            comboBox_sys.Items.AddRange(new object[] { "Bootloader_permission", "BootLoader", "ASR_Enable(0)", "ASR_Enable(1)", "BLE_Enable(0)", "BLE_Enable(1)", "Teach_Enable(0)", "Teach_Enable(1)", "audio_vol(0)", "audio_vol(1)", "audio_vol(2)", "audio_vol(3)", "time_Pag_jump(300)", "if config", "factory_default", "ID_SET", "firmware_default", "bt_prog_matrix_debug", "print_Bt_prog", "Charge_motor_Lock", "IP2315_print_sta", "IP2315_ChargerEn(0)", "IP2315_ChargerEn(1)", "OID_print_sta", "ADC_print_sta", "size", "help", "time", "clear", "cpuid", "reset", "power on", "cat pico.c", "Picoc_run", "Gray_in_calib(0)", "Gray_in_calib(1)", "IMU_Z_calib" });
-            comboBox_sys.Location = new Point(191, 79);
-            comboBox_sys.Margin = new Padding(6, 5, 6, 5);
-            comboBox_sys.Name = "comboBox_sys";
-            comboBox_sys.Size = new Size(275, 36);
-            comboBox_sys.TabIndex = 58;
-            comboBox_sys.Text = "Bootloader_permission";
-            // 
-            // bt_run_sys
-            // 
-            bt_run_sys.Location = new Point(15, 79);
-            bt_run_sys.Margin = new Padding(6, 5, 6, 5);
-            bt_run_sys.Name = "bt_run_sys";
-            bt_run_sys.Size = new Size(165, 41);
-            bt_run_sys.TabIndex = 57;
-            bt_run_sys.Text = "系统";
-            bt_run_sys.UseVisualStyleBackColor = true;
-            bt_run_sys.Click += bt_run_sys_Click;
-            // 
-            // comboBox_模式
-            // 
-            comboBox_模式.FormattingEnabled = true;
-            comboBox_模式.Items.AddRange(new object[] { "Pag_desktop", "Pag_desk_voice", "Pag_desk_lively", "Pag_prog_bt", "Pag_prog_Voice", "Pag_prog_run", "Pag_C_run", "Pag_C_stop", "Pag_free_emoji", "Pag_Low_power", "Pag_download_PC", "Pag_sleep", "Pag_bt_bind", "Pag_follow_line", "Pag_follow_line_AI_find", "patrol_AI", "Pag_go_line_RGB", "Pag_operation", "Pag_user_guide", "Pag_PWER_ON", "Pag_PWER_OFF", "Pag_info_BT_break", "Pag_info_BT_connect", "Pag_charge_not_ON", "Pag_charge_full_not_ON", "Pag_LOW_BAT", "Pag_LOW_BAT_PWER_OFF", "Pag_task_mgr", "Pag_debug", "Pag_Factory_mode" });
-            comboBox_模式.Location = new Point(191, 30);
-            comboBox_模式.Margin = new Padding(6, 5, 6, 5);
-            comboBox_模式.Name = "comboBox_模式";
-            comboBox_模式.Size = new Size(275, 36);
-            comboBox_模式.TabIndex = 56;
-            comboBox_模式.Text = "Pag_desktop";
-            // 
-            // bt_run_mode
-            // 
-            bt_run_mode.Location = new Point(15, 28);
-            bt_run_mode.Margin = new Padding(6, 5, 6, 5);
-            bt_run_mode.Name = "bt_run_mode";
-            bt_run_mode.Size = new Size(165, 41);
-            bt_run_mode.TabIndex = 55;
-            bt_run_mode.Text = "模式";
-            bt_run_mode.UseVisualStyleBackColor = true;
-            bt_run_mode.Click += bt_run_mode_Click;
             // 
             // pictureBox_demo
             // 
@@ -712,36 +605,11 @@
             timer_com_open.Interval = 1000;
             timer_com_open.Tick += timer_com_open_Tick;
             // 
-            // Text_script
-            // 
-            Text_script.BorderStyle = BorderStyle.None;
-            Text_script.Font = new Font("Courier New", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            Text_script.Location = new Point(11, 36);
-            Text_script.Margin = new Padding(6, 5, 6, 5);
-            Text_script.Name = "Text_script";
-            Text_script.Size = new Size(357, 796);
-            Text_script.TabIndex = 0;
-            Text_script.Text = "";
-            Text_script.TextChanged += Text_script_TextChanged;
-            // 
-            // groupBox2
-            // 
-            groupBox2.Controls.Add(Text_script);
-            groupBox2.Location = new Point(1614, 63);
-            groupBox2.Margin = new Padding(6, 5, 6, 5);
-            groupBox2.Name = "groupBox2";
-            groupBox2.Padding = new Padding(6, 5, 6, 5);
-            groupBox2.Size = new Size(379, 894);
-            groupBox2.TabIndex = 5;
-            groupBox2.TabStop = false;
-            groupBox2.Text = "记录";
-            // 
             // Form_main
             // 
             AutoScaleDimensions = new SizeF(13F, 28F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(2004, 1006);
-            Controls.Add(groupBox2);
             Controls.Add(TabCont);
             Controls.Add(statusStrip);
             Controls.Add(menuStrip);
@@ -765,13 +633,11 @@
             groupBox_cmd_program.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBox_demo).EndInit();
             TabCont.ResumeLayout(false);
-            groupBox2.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
-        private GroupBox groupBox2;
         private GroupBox groupBox3;
         private StatusStrip statusStrip;
         private MenuStrip menuStrip;
@@ -819,11 +685,7 @@
         private GroupBox groupBox_cmd_program;
         private PictureBox pictureBox_demo;
         private TabControl TabCont;
-        private ComboBox comboBox_模式;
-        private Button bt_run_mode;
         private System.Windows.Forms.Timer timer_com_open;
-        private ComboBox comboBox_sys;
-        private Button bt_run_sys;
         private ToolStripMenuItem 调试DToolStripMenuItem;
         private ToolStripMenuItem 折线图SToolStripMenuItem;
         private ToolStripMenuItem 文本框TToolStripMenuItem;
@@ -831,8 +693,6 @@
         private ComboBox comboBox_set_start_up;
         private Button bt_set_start_up;
         private ToolStripMenuItem 调试助手PIDPToolStripMenuItem;
-        private ComboBox comboBox_小游戏;
-        private Button bt_小游戏;
         private ToolStripMenuItem 固件加密工具EToolStripMenuItem;
         private ToolStripStatusLabel toolStripStatusLabel2;
         private ToolStripStatusLabel toolStripStatusLabel3;
@@ -843,9 +703,6 @@
         private ToolStripStatusLabel toolStripStatusLabel6;
         private Label label29;
         private PictureBox pictureBox1;
-        private ComboBox comboBox_程序指令;
-        private Button bt_程序指令;
         private ToolStripMenuItem 文本加密MToolStripMenuItem;
-        public static RichTextBox Text_script;
     }
 }

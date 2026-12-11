@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "SdOlot6PqcA=",
+  "dgSpecHash": "0hWeqOewWqU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+  "projectFilePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\xxing\\.nuget\\packages\\aforge\\2.2.5\\aforge.2.2.5.nupkg.sha512",
     "C:\\Users\\xxing\\.nuget\\packages\\aforge.controls\\2.2.5\\aforge.controls.2.2.5.nupkg.sha512",
@@ -119,9 +119,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“AForge 2.2.5”。此包可能与项目不完全兼容。",
-      "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "filePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "libraryId": "AForge",
       "targetGraphs": [
         "net8.0-windows"
@@ -131,9 +131,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“AForge.Controls 2.2.5”。此包可能与项目不完全兼容。",
-      "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "filePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "libraryId": "AForge.Controls",
       "targetGraphs": [
         "net8.0-windows"
@@ -143,9 +143,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“AForge.Imaging 2.2.5”。此包可能与项目不完全兼容。",
-      "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "filePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "libraryId": "AForge.Imaging",
       "targetGraphs": [
         "net8.0-windows"
@@ -155,9 +155,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“AForge.Math 2.2.5”。此包可能与项目不完全兼容。",
-      "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "filePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "libraryId": "AForge.Math",
       "targetGraphs": [
         "net8.0-windows"
@@ -167,9 +167,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“AForge.Video 2.2.5”。此包可能与项目不完全兼容。",
-      "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "filePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "libraryId": "AForge.Video",
       "targetGraphs": [
         "net8.0-windows"
@@ -179,9 +179,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“AForge.Video.DirectShow 2.2.5”。此包可能与项目不完全兼容。",
-      "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "filePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "libraryId": "AForge.Video.DirectShow",
       "targetGraphs": [
         "net8.0-windows"
@@ -191,9 +191,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“OpenCL.Net 2.2.9”。此包可能与项目不完全兼容。",
-      "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "filePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "libraryId": "OpenCL.Net",
       "targetGraphs": [
         "net8.0-windows"
@@ -203,9 +203,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "已使用“.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1”而不是项目目标框架“net8.0-windows7.0”还原包“SkiaSharp.Views.WindowsForms 3.119.0”。此包可能与项目不完全兼容。",
-      "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+      "filePath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
       "libraryId": "SkiaSharp.Views.WindowsForms",
       "targetGraphs": [
         "net8.0-windows"

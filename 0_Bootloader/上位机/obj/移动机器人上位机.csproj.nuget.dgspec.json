@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj": {}
+    "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj": {}
   },
   "projects": {
-    "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj": {
+    "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+        "projectUniqueName": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
         "projectName": "移动机器人上位机",
-        "projectPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\移动机器人上位机.csproj",
+        "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
         "packagesPath": "C:\\Users\\xxing\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\xxing\\Desktop\\临时文件\\stm32f103c8t6的bootloader\\stm32_bootloader\\上位机\\obj\\",
+        "outputPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\xxing\\AppData\\Roaming\\NuGet\\NuGet.Config",
