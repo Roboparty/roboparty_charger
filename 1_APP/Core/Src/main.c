@@ -43,6 +43,8 @@
 #include "tws_bms.h"
 #include "spi_flash_w25q128.h"
 
+#include "Iap_Upgrade.h"
+
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 
@@ -171,9 +173,8 @@ void LCD_DispRefresh();
   */
 int main(void)
 {
-
 	/* USER CODE BEGIN 1 */
-//    SCB->VTOR = 0x08004000;
+    SCB->VTOR = FLASH_APP1_ADDR;
 	/* USER CODE END 1 */
 
 	/* MCU Configuration--------------------------------------------------------*/
