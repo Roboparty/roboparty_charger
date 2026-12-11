@@ -1,7 +1,7 @@
 #include "delay.h"
 #include "sys.h"
 
-static uint8_t  fac_us=0;//us延时倍乘数
+static uint8_t fac_us=0;//us延时倍乘数
 
 /***********************************************************************
 * 初始化延迟函数
@@ -13,11 +13,11 @@ void delay_init()
 {
 	u32 reload;
 	SysTick_CLKSourceConfig(SysTick_CLKSource_HCLK_Div8);	//选择外部时钟  HCLK/8
-	fac_us = SystemCoreClock/8000000;	//为系统时钟的1/8  
-	reload = SystemCoreClock/8000000;		//每秒钟的计数次数 单位为K	   
-	SysTick->CTRL |= SysTick_CTRL_TICKINT_Msk;   	//开启SYSTICK中断
-	SysTick->LOAD = 0xffffffff; 	//每1/OS_TICKS_PER_SEC秒中断一次	
-	SysTick->CTRL |= SysTick_CTRL_ENABLE_Msk;   	//开启SYSTICK    
+	fac_us = SystemCoreClock/8000000;			//为系统时钟的1/8  
+	reload = SystemCoreClock/8000000;			//每秒钟的计数次数 单位为K	   
+	SysTick->CTRL |= SysTick_CTRL_TICKINT_Msk;	//开启SYSTICK中断
+	SysTick->LOAD  = 0xffffffff; 				//每1/OS_TICKS_PER_SEC秒中断一次	
+	SysTick->CTRL |= SysTick_CTRL_ENABLE_Msk;  	//开启SYSTICK    
 }								    
 
 /***********************************************************************

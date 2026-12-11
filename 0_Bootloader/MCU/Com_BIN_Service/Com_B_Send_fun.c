@@ -15,7 +15,7 @@
 // 发送一字节
 void Com_B_send_byte(Com_B_Role_em Role_RX, unsigned char dat)
 {
-	USART_Send_Byte (USART1, dat);
+	USART_Send_Byte (USART3, dat);
 }
 
 void Com_B_send_n_byte(Com_B_Role_em Role_RX, char* dat, int n)

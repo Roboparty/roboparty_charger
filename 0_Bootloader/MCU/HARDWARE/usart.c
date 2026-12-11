@@ -25,8 +25,9 @@ void (*UART1_rec_hook)(uint8_t) = UART_rec_hook_NULL;
 void (*UART3_rec_hook)(uint8_t) = UART_rec_hook_NULL;
 
 /************************************************* 串口1 ********************************************************/
- 
-//串口1初始化
+/*************************************************************
+* 串口1初始化
+*************************************************************/
 void UART1_init(u32 bound)
 {
     //GPIO端口设置
@@ -79,6 +80,63 @@ void USART1_IRQHandler(void)
      }
 }
 
+/************************************************* 串口1 ********************************************************/
+/*************************************************************
+* 串口3初始化
+*************************************************************/
+void UART3_init(u32 bound)
+{
+    //GPIO端口设置
+    GPIO_InitTypeDef GPIO_InitStructure;
+	USART_InitTypeDef USART_InitStructure;
+	NVIC_InitTypeDef NVIC_InitStructure;
+		
+	RCC_APB1PeriphClockCmd(RCC_APB1Periph_USART3, ENABLE);	//使能USART时钟
+	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOB , ENABLE);	//使能GPIOA时钟
+	
+     //USART3_TX   PB10
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_10; 					//pin
+    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF_PP;				//复用推挽输出
+    GPIO_Init(GPIOB, &GPIO_InitStructure);
+   
+    //USART3_RX	  PB11
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_11;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;				// 输入上拉
+    GPIO_Init(GPIOB, &GPIO_InitStructure);  
+
+	//USART3 NVIC 配置
+    NVIC_InitStructure.NVIC_IRQChannel = USART3_IRQn;
+	NVIC_InitStructure.NVIC_IRQChannelPreemptionPriority=3 ;	// 抢占优先级3
+	NVIC_InitStructure.NVIC_IRQChannelSubPriority = 3;			// 子优先级3
+	NVIC_InitStructure.NVIC_IRQChannelCmd = ENABLE;				// IRQ通道使能
+	NVIC_Init(&NVIC_InitStructure);								// 根据指定的参数初始化VIC寄存器
+
+	//USART 初始化设置
+	USART_InitStructure.USART_BaudRate = bound;//
+	USART_InitStructure.USART_WordLength = USART_WordLength_8b;	// 字长为8位数据格式
+	USART_InitStructure.USART_StopBits = USART_StopBits_1;		// 一个停止位
+	USART_InitStructure.USART_Parity = USART_Parity_No;			// 无奇偶校验位
+	USART_InitStructure.USART_HardwareFlowControl = USART_HardwareFlowControl_None;//无硬件数据流控制
+	USART_InitStructure.USART_Mode = USART_Mode_Rx | USART_Mode_Tx;	//收发模式
+
+    USART_Init(USART3, &USART_InitStructure); 					// 初始化串口
+    USART_ITConfig(USART3, USART_IT_RXNE, ENABLE);				// 开启中断
+    USART_Cmd(USART3, ENABLE);                    				// 使能串口 
+}
+
+//串口3中断服务程序
+void USART3_IRQHandler(void)                	
+{
+	if(USART_GetITStatus(USART3, USART_IT_RXNE) != RESET)  	//接收中断
+	{
+		USART_ClearITPendingBit(USART3, USART_IT_RXNE);		//清中断标志位
+		
+		// 以下为用户代码
+		UART3_rec_hook(USART3->DR);
+     }
+}
+
 /****************************************************************************
 * 串口发送一字节
 *****************************************************************************/
@@ -101,19 +159,19 @@ void UART_SendString(USART_TypeDef* USARTx, uint8_t *dat)
 	}
 }
 
-void U1_SendString(uint8_t *dat)
+void Debug_SendString(uint8_t *dat)
 {
-	UART_SendString(USART1, dat);
+	UART_SendString(USART3, dat);
 }
 
 /************************************************************************************
-* 显示数字
+* 发送数字
 * 参数：x，y - 坐标
 *		Width- 宽度（有几位数）
 *		v	 - 数字
 * 说明：右对齐
 *************************************************************************************/
-void U1_SendNum(uint8_t Width, u32 v)
+void Debug_SendNum(uint8_t Width, u32 v)
 {
 	uint8_t a[11];
 	uint8_t *p;
@@ -134,13 +192,13 @@ void U1_SendNum(uint8_t Width, u32 v)
 	p = &a[10-Width];
 
 	// 显示
-	U1_SendString(p);
+	Debug_SendString(p);
 }
 
 /************************************************************************************
-* 显示十进制数字（不补零）
+* 发送十进制数字（不补零）
 *************************************************************************************/
-void U1_SendDec(u32 v)
+void Debug_SendDec(u32 v)
 {
 	uint8_t a[12];
 	uint8_t n = 0;
@@ -154,14 +212,14 @@ void U1_SendDec(u32 v)
 
 	for(i=n; i>0; i--)
 	{
-		USART_Send_Byte(USART1, a[i-1]);
+		USART_Send_Byte(USART3, a[i-1]);
 	}
 }
 
 /************************************************************************************
-* 显示十六进制数字（大写，固定宽度，右对齐，Width 1~8）
+* 发送十六进制数字（大写，固定宽度，右对齐，Width 1~8）
 *************************************************************************************/
-void U1_SendHex(u8 Width, u32 v)
+void Debug_SendHex(u8 Width, u32 v)
 {
 	const uint8_t hex[] = "0123456789ABCDEF";
 	u8 i;
@@ -171,6 +229,6 @@ void U1_SendHex(u8 Width, u32 v)
 
 	for(i=Width; i>0; i--)
 	{
-		USART_Send_Byte(USART1, hex[(v >> ((i-1)*4)) & 0x0F]);
+		USART_Send_Byte(USART3, hex[(v >> ((i-1)*4)) & 0x0F]);
 	}
 }

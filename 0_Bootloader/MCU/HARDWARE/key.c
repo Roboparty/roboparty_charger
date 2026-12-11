@@ -16,14 +16,26 @@ uint8_t     key_1_last=1;
  ***********************************************************************/
 void key_Init (void)
 {
+#if 1
 	GPIO_InitTypeDef GPIO_InitStructure;
 
-	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA, ENABLE);	//使能USART1，GPIOA时钟
+	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA, ENABLE);	//使能GPIOA时钟
 	
     GPIO_InitStructure.GPIO_Pin = GPIO_Pin_5; 					//pin
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;				//复用推挽输出
     GPIO_Init(GPIOA, &GPIO_InitStructure);
+#else
+	// 使能PORTA口时钟  
+	RCC->APB2ENR |= RCC_APB2ENR_IOPAEN;   
+
+	// 2. 配置 PA5 模式：PA5 在 CRL（pin0~7），占 bit[23:20]
+	GPIOA->CRL &= ~(0xFu << 20);   /* 先清掉 MODE5[21:20] 与 CNF5[23:22] */
+	GPIOA->CRL |=  (0x8u << 20);   /* CNF5=10 上/下拉输入，MODE5=00 输入模式 */
+
+	// 3. 上/下拉选择：ODR 对应位写 1 才是上拉，写 0 是下拉
+	GPIOA->ODR |= (1u << 5);
+#endif
 }
 
 /***********************************************************************
@@ -117,8 +129,8 @@ void key_test(void)
 			//printf ("ch %2d: %4d key\r\n", 14, ADC_filter (14));
 			switch (key)
 			{
-				case Key_1		:	U1_SendString("Key_1\r\n");	break;
-				case Key_1_L	:	U1_SendString("Key_1_L\r\n");	break;
+				case Key_1		:	Debug_SendString("Key_1\r\n");	break;
+				case Key_1_L	:	Debug_SendString("Key_1_L\r\n");	break;
 
 				default:break;
 			}

@@ -56,7 +56,7 @@ uint8_t Boot_Cfg_default(void)
 {
 	uint16_t i;
 
-	U1_SendString("Boot_Cfg Load default\r\n");
+	Debug_SendString("Boot_Cfg Load default\r\n");
 	
 	memset(&Boot_Cfg, 0, sizeof Boot_Cfg);
 
@@ -82,18 +82,13 @@ uint8_t Boot_Cfg_default(void)
 *****************************************************************************/
 void Boot_Cfg_Print(void)
 {
-	U1_SendString("/**** Boot_Cfg ****/\r\n");
-	U1_SendString("Boot Param\r\n");
-	U1_SendString("  Version   :  "); U1_SendDec(Boot_Cfg.Version); U1_SendString("\r\n");
-	U1_SendString("  Boot_Soft :  "); U1_SendString((u8*)Boot_Cfg.SoftwareDate); U1_SendString("\r\n");
-	U1_SendString("  Size      :  "); U1_SendNum(3, sizeof Boot_Cfg); U1_SendString(" Byte\r\n");
-	U1_SendString("  Write     :  "); U1_SendDec(Boot_Cfg.Write_Count); U1_SendString(" times\r\n");
-	U1_SendString("\r\n");
-
-//	printf("Boot_permis: %d\r\n"			, Boot_Cfg.Bootloader_permission	);
-//	U1_SendString("\r\n");
-
-	U1_SendString("/******************/\r\n");
+	Debug_SendString("/* Boot_Cfg */\r\n");
+	Debug_SendString("Boot Param\r\n");
+	Debug_SendString("  Version   :  "); Debug_SendDec(Boot_Cfg.Version); Debug_SendString("\r\n");
+	Debug_SendString("  Boot_Soft :  "); Debug_SendString((u8*)Boot_Cfg.SoftwareDate); Debug_SendString("\r\n");
+	Debug_SendString("  Size      :  "); Debug_SendNum(3, sizeof Boot_Cfg); Debug_SendString(" Byte\r\n");
+	Debug_SendString("  Write     :  "); Debug_SendDec(Boot_Cfg.Write_Count); Debug_SendString(" times\r\n");
+	Debug_SendString("\r\n");
 }
 
 /****************************************************************************
@@ -112,7 +107,7 @@ void Boot_Cfg_Write(void)
 	/* 写入次数 */
 	Boot_Cfg.Write_Count++;
 	Boot_Cfg.Bootloader_permission = 0;
-	U1_SendString("Boot_Cfg Write, "); U1_SendDec(Boot_Cfg.Write_Count); U1_SendString(" times\r\n");
+	Debug_SendString("Boot_Cfg Write, "); Debug_SendDec(Boot_Cfg.Write_Count); Debug_SendString(" times\r\n");
 	STMFLASH_Write (FLASH_Boot_Config_ADDR, (u16*)&Boot_Cfg, sizeof(Boot_Cfg)/2 );
 }
 

@@ -253,7 +253,7 @@ Begin:
 			goto End;
 		}
 
-		if (NACK_count != Com_B_Read_ACK_count (Role_RX))    // 发送失败，重试
+		if (NACK_count != Com_B_Read_NAK_count (Role_RX))    // 发送失败，重试
 		{
 			Err_count++;
 

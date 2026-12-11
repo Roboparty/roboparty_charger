@@ -158,7 +158,7 @@ Com_B_RES_em CMD_Fun_Upgrade_Begin (Com_B_Role_em Role_TX, uint8_t *data, uint16
 	// 如果是Pico.c固件，则重启进入app
 	if( strstr(Com_B_Upgrade.Name, "Pico.c") )
 	{
-		U1_SendString("Jump to APP\r\n");
+		Debug_SendString("Jump to APP\r\n");
 		Pag_load( Pag_load_app );
 		return RES_default;
 	}
@@ -187,9 +187,9 @@ Com_B_RES_em CMD_Fun_Upgrade_Begin (Com_B_Role_em Role_TX, uint8_t *data, uint16
 
 //		taskENTER_CRITICAL();        //进入临界区
 
-		U1_SendString("FileName: "); U1_SendString(Com_B_Upgrade.Name); U1_SendString("\r\n");
-		U1_SendString("FileSize: "); U1_SendDec(Com_B_Upgrade.Size); U1_SendString(" Byte\r\n");
-		U1_SendString("FileCrc : "); U1_SendDec(Com_B_Upgrade.Crc); U1_SendString("\r\n");
+		Debug_SendString("FileName: "); Debug_SendString(Com_B_Upgrade.Name); Debug_SendString("\r\n");
+		Debug_SendString("FileSize: "); Debug_SendDec(Com_B_Upgrade.Size); Debug_SendString(" Byte\r\n");
+		Debug_SendString("FileCrc : "); Debug_SendDec(Com_B_Upgrade.Crc); Debug_SendString("\r\n");
 
 		/* write to file */
 		res = COM_B_IAP_Begin_handler (Com_B_Upgrade.Name, Com_B_Upgrade.Addr, Com_B_Upgrade.Size, Com_B_Upgrade.Crc);
@@ -252,7 +252,7 @@ Com_B_RES_em CMD_Fun_Upgrade_End (Com_B_Role_em Role_TX, uint8_t *data, uint16_t
 	uint16_t crc = CRC16_Modbus ((uint8_t*)Com_B_Upgrade.Addr, Com_B_Upgrade.Size);
 	if(Com_B_Upgrade.Crc != crc || Com_B_Upgrade.Crc == 0)	// CRC校验失败
 	{
-		U1_SendString("Err Crc: "); U1_SendDec(Com_B_Upgrade.Crc); U1_SendString(" != "); U1_SendDec(crc); U1_SendString("\r\n");
+		Debug_SendString("Err Crc: "); Debug_SendDec(Com_B_Upgrade.Crc); Debug_SendString(" != "); Debug_SendDec(crc); Debug_SendString("\r\n");
 
 		// 如果是MCU.bin固件
 		if( strstr(Com_B_Upgrade.Name, "MCU.bin") )
@@ -266,7 +266,7 @@ Com_B_RES_em CMD_Fun_Upgrade_End (Com_B_Role_em Role_TX, uint8_t *data, uint16_t
 				App1_sta_Write();
 			}
 
-			U1_SendString("Upgrade MCU.bin Err\r\n");
+			Debug_SendString("Upgrade MCU.bin Err\r\n");
 		}
 
 		delay_ms(5);
@@ -292,7 +292,7 @@ Com_B_RES_em CMD_Fun_Upgrade_End (Com_B_Role_em Role_TX, uint8_t *data, uint16_t
 
 			delay_ms(5);
 
-			U1_SendString("Upgrade MCU.bin OK\r\n");
+			Debug_SendString("Upgrade MCU.bin OK\r\n");
 		}
 
 		COM_B_IAP_End_handler ();

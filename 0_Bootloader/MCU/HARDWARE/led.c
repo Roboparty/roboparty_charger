@@ -13,9 +13,10 @@ void LED_Init (void)
 
 	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA | RCC_APB2Periph_GPIOB, ENABLE);	//使能时钟
 	
-    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_6 | GPIO_Pin_7; 					//pin
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
-    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;				//复用推挽输出
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP;			//复用推挽输出
+	
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_6 | GPIO_Pin_7; 		//pin
     GPIO_Init(GPIOA, &GPIO_InitStructure);
 	
     GPIO_InitStructure.GPIO_Pin = GPIO_Pin_0; 					//pin

@@ -16,7 +16,7 @@ void Pag_PWER_ON(void)
 	/* 加载页面 */
 	if( if_Form_Load() )
 	{
-		U1_SendString("Pag_POWER_ON\r\n");
+		Debug_SendString("Pag_POWER_ON\r\n");
 
 //		HT1632C_icon_24x8(icon_water);
 

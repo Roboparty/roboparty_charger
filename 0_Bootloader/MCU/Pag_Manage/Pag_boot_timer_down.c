@@ -14,13 +14,13 @@ void Pag_boot_timer_down(void)
 	/* 加载页面 */
 	if( if_Form_Load() )
 	{
-		U1_SendString("Pag_boot_timer_down\r\n");
+		Debug_SendString("Pag_boot_timer_down\r\n");
 
 		// 校验固件CRC
 		uint8_t res = IAP_check_firmware ();
 		if( 0 != res )
 		{
-			U1_SendString("APP1 Err: "); U1_SendDec(res); U1_SendString(", firmware_default\r\n");
+			Debug_SendString("APP1 Err: "); Debug_SendDec(res); Debug_SendString(", firmware_default\r\n");
 		}
 
 		Time_down = 2;
@@ -32,11 +32,11 @@ void Pag_boot_timer_down(void)
 	/* 页面刷新 */
 	if( if_Data_Refresh() )
 	{
-		U1_SendString("|_"); U1_SendDec(Time_down); U1_SendString("_|");
+		Debug_SendString("|_"); Debug_SendDec(Time_down); Debug_SendString("_|");
 		Time_down--;
 		if( Time_down == 0 )
 		{
-			U1_SendString("|_"); U1_SendDec(Time_down); U1_SendString("_|\r\n");
+			Debug_SendString("|_"); Debug_SendDec(Time_down); Debug_SendString("_|\r\n");
 			Pag_load( Pag_load_app );
 		}
 	}

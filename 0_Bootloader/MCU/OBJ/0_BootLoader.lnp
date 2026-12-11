@@ -36,10 +36,11 @@
 "..\obj\stm32f10x_rcc.o"
 "..\obj\stm32f10x_tim.o"
 "..\obj\stm32f10x_usart.o"
+"..\obj\stm32f10x_iwdg.o"
 "..\obj\core_cm3.o"
 "..\obj\startup_stm32f10x_hd.o"
 "..\obj\sys.o"
---strict --scatter "..\OBJ\0_BootLoader.sct"
+--library_type=microlib --strict --scatter "..\OBJ\0_BootLoader.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers
 --list ".\0_BootLoader.map" -o ..\OBJ\0_BootLoader.axf

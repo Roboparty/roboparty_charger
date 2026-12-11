@@ -65,7 +65,7 @@ uint8_t IAP_check_firmware (void)
 		return 1;
 	}
 
-	if( App1_sta.Size >= 300*1024 )
+	if( App1_sta.Size >= 50*1024 )
 	{
 		return 1;
 	}

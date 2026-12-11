@@ -26,7 +26,7 @@
 #include "usart.h" 
 #include "delay.h" 
 
- 
+
 void NMI_Handler(void)
 {
 }
@@ -36,7 +36,7 @@ void HardFault_Handler(void)
 	/* Go to infinite loop when Hard Fault exception occurs */
 	while (1)
 	{
-		U1_SendString("HardFault_Handler\r\n");
+		Debug_SendString("HardFault_Handler\r\n");
 		delay_ms(1000);
 	}
 }

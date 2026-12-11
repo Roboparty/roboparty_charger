@@ -120,7 +120,7 @@ void CRC_16_TEST(void)
 	uint16_t res;
 	
 	res = CRC16_Modbus(dat, 5);
-	U1_SendHex(4, res); U1_SendString("\r\n");
+	Debug_SendHex(4, res); Debug_SendString("\r\n");
 }
 
 

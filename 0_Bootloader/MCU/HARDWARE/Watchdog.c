@@ -16,11 +16,11 @@
 void Watchdog_Init(u8 prer, u16 rlr)
 {
 #if 0
-	IWDG_WriteAccessCmd(IWDG_WriteAccess_Enable);  	//①使能对寄存器 I 写操作
-	IWDG_SetPrescaler(prer);  						//②预分频值
-	IWDG_SetReload(rlr);  							//②重装载值
-	IWDG_ReloadCounter(); 							//③按照 IWDG 重装载寄存器的值重装载 IWDG 计数器
-	IWDG_Enable();  								//④使能
+	IWDG_WriteAccessCmd(IWDG_WriteAccess_Enable);  	//使能对寄存器 I 写操作
+	IWDG_SetPrescaler(prer);  						//预分频值
+	IWDG_SetReload(rlr);  							//重装载值
+	IWDG_ReloadCounter(); 							//按照 IWDG 重装载寄存器的值重装载 IWDG 计数器
+	IWDG_Enable();  								//使能
 #else
 	IWDG->KR = 0X5555;								//使能对IWDG->PR和IWDG->RLR的写
   	IWDG->PR = prer;  								//设置分频系数

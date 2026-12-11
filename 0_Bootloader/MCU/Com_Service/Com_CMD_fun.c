@@ -46,10 +46,10 @@ uint8_t Cmd_help (const char *dat)
 {
 	uint16_t i;
 
-	U1_SendString(" CMD_list:\r\n");
+	Debug_SendString(" CMD_list:\r\n");
 	for (i = 0; i < Com_Server_data.Cmd_count; i++)
 	{
-		U1_SendString((u8*)Com_CMD_list[i].CMD); U1_SendString("\t"); U1_SendString((u8*)Com_CMD_list[i].note); U1_SendString("\r\n");
+		Debug_SendString((u8*)Com_CMD_list[i].CMD); Debug_SendString("\t"); Debug_SendString((u8*)Com_CMD_list[i].note); Debug_SendString("\r\n");
 	}
 	return 0;
 }
@@ -61,7 +61,7 @@ uint8_t Cmd_reset (const char *dat)
 {
 	NVIC_SystemReset();
 
-	U1_SendString("fail\r\n");
+	Debug_SendString("fail\r\n");
 	return 0;
 }
 

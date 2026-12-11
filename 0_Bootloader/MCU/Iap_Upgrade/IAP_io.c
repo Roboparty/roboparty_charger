@@ -46,7 +46,7 @@ uint8_t COM_B_IAP_Begin_handler (uint8_t *Name, uint32_t Addr, uint32_t Size, ui
 		res = FLASH_ErasePage(Addr + i * STM_SECTOR_SIZE);//擦除这个扇区
 		if( res != FLASH_COMPLETE )
 		{
-			U1_SendString("Err flash_sector_erase "); U1_SendDec(res); U1_SendString("\r\n");
+			Debug_SendString("Err flash_sector_erase "); Debug_SendDec(res); Debug_SendString("\r\n");
 			FLASH_Lock ();
 			return 1;
 		}

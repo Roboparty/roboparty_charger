@@ -23,7 +23,7 @@ Com_Server_t Com_Server_data;
 void Com_Init(void)
 {
 	Com_FIFO_Init(&Com_Fifo);
-		
+	
 	memset(&Com_Server_data, 0, sizeof Com_Server_data);
 	Com_Server_data.enable = 1;
 	Com_Server_data.Cmd_count   = Com_CMD_get_count();
@@ -60,7 +60,7 @@ void Com_Server_EXIT(void)
 	
 	// 准备下一次运行
 	Com_Server_data.ProgramRun = Com_Server_Seach;
-	U1_SendString("Boot: ");	// 准备下一次运行
+	Debug_SendString("Boot: ");	// 准备下一次运行
 }
 
 uint8_t Com_Server_Seach(const char *dat)
@@ -86,13 +86,13 @@ uint8_t Com_Server_Seach(const char *dat)
 			{
 				if(temp == '\r')
 				{
-					U1_SendString("\r\n");
+					Debug_SendString("\r\n");
 				}
 				else
 				{
 					uint8_t str[2] = {0,0};
 					str[0] = temp;
-					U1_SendString(str);
+					Debug_SendString(str);
 				}
 			}
 
@@ -138,7 +138,7 @@ void Com_Analyze_Package(const char *rec_data)
 	}
 	// 在上述循环中没有找到匹配的命令
 	//printf("%s", rec_data);
-	U1_SendString(" Command not found\r\n");
+	Debug_SendString(" CMD not found\r\n");
 }
 
 

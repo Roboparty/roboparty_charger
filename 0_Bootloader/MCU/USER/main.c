@@ -42,9 +42,9 @@ int main(void)
 {	
 	delay_init();	    	 		// 延时函数初始化
 
-	UART1_rec_hook = Com_B_U1_rec_byte;
-	UART1_init(115200);	 			// 串口初始化为115200
-		U1_SendString("\fBootLoad\r\n");
+	UART3_rec_hook = Com_B_U1_rec_byte;
+	UART3_init(115200);	 			// 串口初始化为115200
+		Debug_SendString("\fRoboParty\r\n");
 	TIM3_Int_Init(50, 7199);		// 定时器3，时间5ms，用于通信协议分帧
 
 	TIM2_Int_Init(100, 7199);		// 定时器2，任务组10ms中断，100,7199
@@ -52,6 +52,9 @@ int main(void)
 	
 	Com_B_Init();
 	Com_Init();
+	
+	Boot_Cfg_init();
+	App_sta_init();
 	
 	// 调试某个功能，不用请屏蔽
 //	test();
@@ -61,7 +64,7 @@ int main(void)
 	while(1)
 	{
 		Com_B_U1_Server ();			// 通信解析 服务
-//		Com_Server ();				// 通信解析 服务
+		Com_Server ();				// 通信解析 服务
 		PagManage();				// 页面管理
 		FeedWatchdog();				// 看门狗喂狗
 	}
@@ -69,13 +72,13 @@ int main(void)
 
 void test(void)
 {
-	U1_SendString("Test Pag\r\n");
+	Debug_SendString("Test Pag\r\n");
 	
 	while(1)
 	{
 		/* 定时器测试 */
-		U1_SendNum(4, GetTime_s() );
-		U1_SendString("\r\n");
+		Debug_SendNum(4, GetTime_s() );
+		Debug_SendString("\r\n");
 		
 		/* LED测试 */
 //		LED_test ();

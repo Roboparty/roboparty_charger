@@ -12,7 +12,7 @@ void Pag_desktop(void)
 	/* 加载页面 */
 	if( if_Form_Load() )
 	{
-		U1_SendString("Pag_desktop\r\n");
+		Debug_SendString("Pag_desktop\r\n");
 
 		PagMge.time_refresh = GetTime_100ms() + 9;
 		PagMge.time_jump = GetTime_100ms() + 60*10;	// 无操作跳转时间

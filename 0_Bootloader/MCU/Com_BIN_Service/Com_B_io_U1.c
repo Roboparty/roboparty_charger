@@ -29,7 +29,7 @@ void Com_B_U1_timer_stop()
 // 移植函数
 void Com_B_U1_timer_handler()
 {
-//	U1_SendString("Com_B_U1_timer_handler\r\n");
+//	Debug_SendString("Com_B_U1_timer_handler\r\n");
 	
 	Com_B_U1_rev_ok++;
 	Com_B_U1_timer_stop ();

@@ -15,12 +15,13 @@ void Pag_load_app()
 	/* 加载页面 */
 	if( if_Form_Load() )
 	{
-		U1_SendString("Pag_load_app\r\n");
+		Debug_SendString("Pag_load_app\r\n");
 
+#if 0
 		// 检车固件标记
 		if( 0 == App1_sta.OK )
 		{
-			U1_SendString("APP1 not OK\r\n");
+			Debug_SendString("APP1 not OK\r\n");
 			Pag_load( Pag_download_PC );
 			return;
 		}
@@ -28,11 +29,12 @@ void Pag_load_app()
 		// 校验固件CRC
 		if( 0 != IAP_check_firmware () )
 		{
-			U1_SendString("APP1.crc Err\r\n");
+			Debug_SendString("APP1.crc Err\r\n");
 			Pag_load( Pag_download_PC );
 			return;
 		}
-
+#endif
+		
 		//判断是否为0x08XXXXXX
 		if (((*(vu32*) (FLASH_APP1_ADDR + 4)) & 0xFF000000) == 0x08000000)
 		{
@@ -40,7 +42,7 @@ void Pag_load_app()
 		}
 		else
 		{
-			U1_SendString("FLASH_APP1_ADDR Err\r\n");
+			Debug_SendString("FLASH_APP1_ADDR Err\r\n");
 		}
 	}
 

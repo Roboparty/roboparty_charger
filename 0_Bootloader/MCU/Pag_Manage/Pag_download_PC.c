@@ -21,7 +21,7 @@ void Pag_download_PC()
 	/* 加载页面 */
 	if( if_Form_Load() )
 	{
-		U1_SendString("Pag_download_PC\r\n");
+		Debug_SendString("Pag_download_PC\r\n");
 
 //		HT1632C_text("Updt");
 
@@ -52,7 +52,7 @@ void Pag_download_PC()
 
 		}
 
-		//U1_SendString(Com_B_pack.debug); U1_SendString("\r\n");
+		//Debug_SendString(Com_B_pack.debug); Debug_SendString("\r\n");
 	}
 
 	/* 按键响应 */
@@ -78,8 +78,8 @@ void Pag_download_PC()
 	if( PagMge.time_jump < GetTime_100ms() )
 	{
 		PagMge.time_jump = GetTime_100ms() + 3*10;
-		U1_SendString("Timeout return\r\n");
-		U1_SendString(Com_B_pack.debug); U1_SendString("\r\n");
+		Debug_SendString("Timeout return\r\n");
+		Debug_SendString(Com_B_pack.debug); Debug_SendString("\r\n");
 	}
 
 	/* 页面关闭 */

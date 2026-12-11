@@ -17,7 +17,7 @@ Com_Fifo_t Com_Fifo;
 // 发送一字节
 void Com_send_byte(unsigned char dat)
 {
-	USART_Send_Byte (USART1, dat);
+	USART_Send_Byte (USART3, dat);
 }
 
 // 移植函数2

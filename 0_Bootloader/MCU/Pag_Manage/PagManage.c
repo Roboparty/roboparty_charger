@@ -30,7 +30,7 @@ void PagManage()
 	}
 	
 	/* 运行当前页面 */
-//	PagMge.Pag_run();
+	PagMge.Pag_run();
 }
 
 /*********************************
