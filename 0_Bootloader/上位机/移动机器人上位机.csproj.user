@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form_about.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_color_dist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_debug_chart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_debug_text.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_HZ_hex.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_OID_imu_chart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_set_boot_run.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_COM_B_helper.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Factory_Pubbo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_debug_PID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_tooltip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_tool_固件加密.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_tool_文本加密.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Upgrade_Bootloader.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Prog_c_lang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Prog_c_lang_OTA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Upgrade_Robot_bk.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Upgrade_Robot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>移动机器人上位机</id>
+    <version>1.0.0</version>
+    <authors>移动机器人上位机</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="bdf23aa7eed46595a99e08a8976fee0d9c4b474c" />
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0">
+        <dependency id="System.IO.Ports" version="8.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WindowsForms" />
+      </group>
+    </frameworkReferences>
+    <contentFiles>
+      <files include="any/net8.0-windows7.0/mobilebot.ico" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="E:\work_wxw\WBGIT\mobilerobot\PCSW\C#\bin\Debug\net8.0-windows\移动机器人上位机.runtimeconfig.json" target="lib\net8.0-windows7.0\移动机器人上位机.runtimeconfig.json" />
+    <file src="E:\work_wxw\WBGIT\mobilerobot\PCSW\C#\bin\Debug\net8.0-windows\移动机器人上位机.dll" target="lib\net8.0-windows7.0\移动机器人上位机.dll" />
+    <file src="E:\work_wxw\WBGIT\mobilerobot\PCSW\C#\mobilebot.ico" target="content\mobilebot.ico" />
+    <file src="E:\work_wxw\WBGIT\mobilerobot\PCSW\C#\mobilebot.ico" target="contentFiles\any\net8.0-windows7.0\mobilebot.ico" />
+  </files>
+</package>

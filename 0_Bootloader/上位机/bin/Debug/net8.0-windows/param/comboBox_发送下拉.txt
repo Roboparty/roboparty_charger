@@ -1,0 +1,38 @@
+if config
+factory_default
+ID_SET
+firmware_default
+Bootloader_permission
+bt_prog_matrix_debug
+size
+help
+time
+clear
+cpuid
+reset
+power on
+ASR_add(10)
+cat pico.c
+Picoc_run
+mode_next
+RmtSped(0)
+RmtSped(1)
+RmtSped(2)
+EX_LCD_PW_set(0)
+EX_LCD_PW_set(1)
+Gray_in_calib(0)
+Gray_in_calib(1)
+EX_IIC_test(0)
+IMU_Z_calib
+snake
+color
+OID_TransmitCmd(0x21)
+OID_TransmitCmd(0x27)
+vdd3_set(0)
+vdd3_set(1)
+vdd5_set(0)
+vdd5_set(1)
+test
+1111
+2222
+3333
