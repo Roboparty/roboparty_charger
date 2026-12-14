@@ -16,7 +16,6 @@ uint8_t     key_1_last=1;
  ***********************************************************************/
 void key_Init (void)
 {
-#if 1
 	GPIO_InitTypeDef GPIO_InitStructure;
 
 	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA, ENABLE);	//使能GPIOA时钟
@@ -25,17 +24,6 @@ void key_Init (void)
     GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;				//复用推挽输出
     GPIO_Init(GPIOA, &GPIO_InitStructure);
-#else
-	// 使能PORTA口时钟  
-	RCC->APB2ENR |= RCC_APB2ENR_IOPAEN;   
-
-	// 2. 配置 PA5 模式：PA5 在 CRL（pin0~7），占 bit[23:20]
-	GPIOA->CRL &= ~(0xFu << 20);   /* 先清掉 MODE5[21:20] 与 CNF5[23:22] */
-	GPIOA->CRL |=  (0x8u << 20);   /* CNF5=10 上/下拉输入，MODE5=00 输入模式 */
-
-	// 3. 上/下拉选择：ODR 对应位写 1 才是上拉，写 0 是下拉
-	GPIOA->ODR |= (1u << 5);
-#endif
 }
 
 /***********************************************************************
@@ -59,7 +47,7 @@ void key_scan(void)
 	static uint32_t time_last = 0;		// 用于长按判断
 	static uint32_t time_DW = 0;		// 长按后进行长时间累加
 
-	if( time_last+15>GetTime_10ms() )	return;
+	if( time_last + 15 > GetTime_10ms() )	return;
 
 	/* key_1 */
 	key_sta = key_1_read();
@@ -67,7 +55,7 @@ void key_scan(void)
 	{
 		key_1_last 	= 0;
 		key_event(Key_1);
-		time_DW=time_last=GetTime_10ms();
+		time_DW = time_last = GetTime_10ms();
 	}
 	else if	( key_1_last==0 && key_sta==0 )	// 持续按下
 	{
@@ -123,6 +111,13 @@ void key_test(void)
 
 	while(1)
 	{
+#if 1	// IO测试
+		Debug_SendString("Key_1: ");
+		Debug_SendNum(1, key_1_read());
+		Debug_SendString("\r\n");
+		delay_ms(200);
+		
+#else	// 案件扫描逻辑测试
 		Key_code_em key = key_read();
 		if( key )
 		{
@@ -137,6 +132,7 @@ void key_test(void)
 		}
 
 		delay_ms(10);
+#endif
 	}
 }
 

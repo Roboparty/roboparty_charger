@@ -18,9 +18,8 @@ void Pag_load_app()
 		Debug_SendString("Pag_load_app\r\n");
 		
 		LCD_Clrear (0x00);  // 全屏填充 0x00
-		LCD_P6x8Str(0, 0, "Pag_load_app");
+		LCD_GBK16 (0, 0, "Pag_load_app");
 
-#if 0
 		// 检查固件标记
 		if( 0 == App1_sta.OK )
 		{
@@ -36,7 +35,6 @@ void Pag_load_app()
 			Pag_load( Pag_download_PC );
 			return;
 		}
-#endif
 		
 		//判断APP中断向量是否为0x08XXXXXX
 		if (((*(vu32*) (FLASH_APP1_ADDR + 4)) & 0xFF000000) == 0x08000000)

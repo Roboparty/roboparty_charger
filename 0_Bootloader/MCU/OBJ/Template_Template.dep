@@ -1,7 +1,7 @@
 Dependencies for Project 'Template', Target 'Template': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
-F (.\main.c)(0x6B1F66B0)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\main.o --omf_browse ..\obj\main.crf --depend ..\obj\main.d)
-I (main.h)(0x6B1F6588)
+F (.\main.c)(0x6B1F8488)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\main.o --omf_browse ..\obj\main.crf --depend ..\obj\main.d)
+I (main.h)(0x6B1F843B)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
@@ -29,6 +29,7 @@ I (..\IAP\iap_load_app.h)(0x6B1BACC9)
 I (..\IAP\UART_Upgrade.h)(0x6B1BACC9)
 I (..\HARDWARE\Watchdog.h)(0x6B1BACC9)
 I (..\HARDWARE\key.h)(0x6B1BACC9)
+I (..\HARDWARE\buzzer.h)(0x6B1F8456)
 I (..\HARDWARE\OLED.h)(0x6B1F6608)
 I (..\Com_Service\Com_Server.h)(0x6B1BACC9)
 I (..\Com_Service\Com_io.h)(0x6B1BACC9)
@@ -72,7 +73,7 @@ I (..\STM32F10x_FWLib\inc\stm32f10x_gpio.h)(0x6B1BACC9)
 I (..\STM32F10x_FWLib\inc\stm32f10x_rcc.h)(0x6B1BACC9)
 I (..\STM32F10x_FWLib\inc\stm32f10x_usart.h)(0x6B1BACC9)
 I (..\STM32F10x_FWLib\inc\misc.h)(0x6B1BACC9)
-F (.\0_BootLoader.map)(0x6B1F7952)()
+F (.\0_BootLoader.map)(0x6B1F89AE)()
 F (..\Pag_Manage\PagManage.c)(0x6B1BD94C)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pagmanage.o --omf_browse ..\obj\pagmanage.crf --depend ..\obj\pagmanage.d)
 I (..\Pag_Manage\PagManage.h)(0x6B1F66C2)
 I (..\Iap_Upgrade\Boot_Config.h)(0x6B1BCC00)
@@ -106,7 +107,7 @@ I (..\Com_BIN_Service\Com_B_Server.h)(0x6B1F5614)
 I (..\Com_BIN_Service\Com_B_io_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\Com_B_Fifo_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\CRC16_Modbus.h)(0x6B1BACC9)
-F (..\Pag_Manage\Pag_boot_timer_down.c)(0x6B1F78EA)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_boot_timer_down.o --omf_browse ..\obj\pag_boot_timer_down.crf --depend ..\obj\pag_boot_timer_down.d)
+F (..\Pag_Manage\Pag_boot_timer_down.c)(0x6B1F84D2)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_boot_timer_down.o --omf_browse ..\obj\pag_boot_timer_down.crf --depend ..\obj\pag_boot_timer_down.d)
 I (..\Pag_Manage\Pag_boot_timer_down.h)(0x6B1BACC9)
 I (..\Pag_Manage\PagManage.h)(0x6B1F66C2)
 I (..\Iap_Upgrade\Boot_Config.h)(0x6B1BCC00)
@@ -140,7 +141,7 @@ I (..\Com_BIN_Service\Com_B_Server.h)(0x6B1F5614)
 I (..\Com_BIN_Service\Com_B_io_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\Com_B_Fifo_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\CRC16_Modbus.h)(0x6B1BACC9)
-F (..\Pag_Manage\Pag_desktop.c)(0x6B1F67C2)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_desktop.o --omf_browse ..\obj\pag_desktop.crf --depend ..\obj\pag_desktop.d)
+F (..\Pag_Manage\Pag_desktop.c)(0x6B1F7AE3)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_desktop.o --omf_browse ..\obj\pag_desktop.crf --depend ..\obj\pag_desktop.d)
 I (..\Pag_Manage\Pag_desktop.h)(0x6B1BACC9)
 I (..\Pag_Manage\PagManage.h)(0x6B1F66C2)
 I (..\Iap_Upgrade\Boot_Config.h)(0x6B1BCC00)
@@ -174,7 +175,7 @@ I (..\Com_BIN_Service\Com_B_Server.h)(0x6B1F5614)
 I (..\Com_BIN_Service\Com_B_io_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\Com_B_Fifo_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\CRC16_Modbus.h)(0x6B1BACC9)
-F (..\Pag_Manage\Pag_download_PC.c)(0x6B1F67C2)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_download_pc.o --omf_browse ..\obj\pag_download_pc.crf --depend ..\obj\pag_download_pc.d)
+F (..\Pag_Manage\Pag_download_PC.c)(0x6B1F89AD)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_download_pc.o --omf_browse ..\obj\pag_download_pc.crf --depend ..\obj\pag_download_pc.d)
 I (..\Pag_Manage\Pag_download_PC.h)(0x6B1BACC9)
 I (..\Pag_Manage\PagManage.h)(0x6B1F66C2)
 I (..\Iap_Upgrade\Boot_Config.h)(0x6B1BCC00)
@@ -212,7 +213,7 @@ I (..\Com_Service\Com_Server.h)(0x6B1BACC9)
 I (..\Com_Service\Com_io.h)(0x6B1BACC9)
 I (..\Com_Service\Com_Fifo.h)(0x6B1BACC9)
 I (..\Com_BIN_Service\Com_B_Send_fun.h)(0x6B1BACC9)
-F (..\Pag_Manage\Pag_load_app.c)(0x6B1F678A)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_load_app.o --omf_browse ..\obj\pag_load_app.crf --depend ..\obj\pag_load_app.d)
+F (..\Pag_Manage\Pag_load_app.c)(0x6B1F8977)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_load_app.o --omf_browse ..\obj\pag_load_app.crf --depend ..\obj\pag_load_app.d)
 I (..\Pag_Manage\Pag_load_app.h)(0x6B1BACC9)
 I (..\Pag_Manage\PagManage.h)(0x6B1F66C2)
 I (..\Iap_Upgrade\Boot_Config.h)(0x6B1BCC00)
@@ -246,7 +247,7 @@ I (..\Com_BIN_Service\Com_B_Server.h)(0x6B1F5614)
 I (..\Com_BIN_Service\Com_B_io_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\Com_B_Fifo_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\CRC16_Modbus.h)(0x6B1BACC9)
-F (..\Pag_Manage\Pag_Power.c)(0x6B1F7951)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_power.o --omf_browse ..\obj\pag_power.crf --depend ..\obj\pag_power.d)
+F (..\Pag_Manage\Pag_Power.c)(0x6B1F7B21)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\pag_power.o --omf_browse ..\obj\pag_power.crf --depend ..\obj\pag_power.d)
 I (..\Pag_Manage\Pag_Power.h)(0x6B1BACC9)
 I (..\Pag_Manage\PagManage.h)(0x6B1F66C2)
 I (..\Iap_Upgrade\Boot_Config.h)(0x6B1BCC00)
@@ -353,7 +354,7 @@ I (..\STM32F10x_FWLib\inc\stm32f10x_flash.h)(0x6B1BACC9)
 I (..\HARDWARE\delay.h)(0x6B1BE781)
 I (..\HARDWARE\usart.h)(0x6B1BF5B5)
 I (..\HARDWARE\Watchdog.h)(0x6B1BACC9)
-F (..\HARDWARE\key.c)(0x6B1BF5B6)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\key.o --omf_browse ..\obj\key.crf --depend ..\obj\key.d)
+F (..\HARDWARE\key.c)(0x6B1F800D)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\key.o --omf_browse ..\obj\key.crf --depend ..\obj\key.d)
 I (..\HARDWARE\key.h)(0x6B1BACC9)
 I (..\SYSTEM\sys.h)(0x6B1BACC9)
 I (..\USER\stm32f10x.h)(0x6B1BACC9)
@@ -372,7 +373,21 @@ I (..\STM32F10x_FWLib\inc\stm32f10x_tim.h)(0x6B1BACC9)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
 I (..\HARDWARE\delay.h)(0x6B1BE781)
 F (..\HARDWARE\led.c)(0x6B1BE8D5)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\led.o --omf_browse ..\obj\led.crf --depend ..\obj\led.d)
-I (..\HARDWARE\led.h)(0x6B1BACC9)
+I (..\HARDWARE\led.h)(0x6B1F8069)
+I (..\SYSTEM\sys.h)(0x6B1BACC9)
+I (..\USER\stm32f10x.h)(0x6B1BACC9)
+I (..\CORE\core_cm3.h)(0x6B1BACC9)
+I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (..\USER\system_stm32f10x.h)(0x6B1BACC9)
+I (..\USER\stm32f10x_conf.h)(0x6B1BACC9)
+I (..\STM32F10x_FWLib\inc\stm32f10x_dbgmcu.h)(0x6B1BACC9)
+I (..\STM32F10x_FWLib\inc\stm32f10x_gpio.h)(0x6B1BACC9)
+I (..\STM32F10x_FWLib\inc\stm32f10x_rcc.h)(0x6B1BACC9)
+I (..\STM32F10x_FWLib\inc\stm32f10x_usart.h)(0x6B1BACC9)
+I (..\STM32F10x_FWLib\inc\misc.h)(0x6B1BACC9)
+I (..\HARDWARE\delay.h)(0x6B1BE781)
+F (..\HARDWARE\buzzer.c)(0x6B1F83CE)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\buzzer.o --omf_browse ..\obj\buzzer.crf --depend ..\obj\buzzer.d)
+I (..\HARDWARE\buzzer.h)(0x6B1F8456)
 I (..\SYSTEM\sys.h)(0x6B1BACC9)
 I (..\USER\stm32f10x.h)(0x6B1BACC9)
 I (..\CORE\core_cm3.h)(0x6B1BACC9)
@@ -625,7 +640,7 @@ I (..\STM32F10x_FWLib\inc\stm32f10x_rcc.h)(0x6B1BACC9)
 I (..\STM32F10x_FWLib\inc\stm32f10x_usart.h)(0x6B1BACC9)
 I (..\STM32F10x_FWLib\inc\misc.h)(0x6B1BACC9)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
-F (..\Iap_Upgrade\App_sta.c)(0x6B1BF5B6)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\app_sta.o --omf_browse ..\obj\app_sta.crf --depend ..\obj\app_sta.d)
+F (..\Iap_Upgrade\App_sta.c)(0x6B1F8902)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\app_sta.o --omf_browse ..\obj\app_sta.crf --depend ..\obj\app_sta.d)
 I (..\Iap_Upgrade\App_sta.h)(0x6B1BACC9)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
 I (..\Iap_Upgrade\Iap_Upgrade.h)(0x6B1F51EE)
@@ -645,7 +660,7 @@ I (..\Iap_Upgrade\Boot_Config.h)(0x6B1BCC00)
 I (..\HARDWARE\stmflash.h)(0x6B1BACC9)
 I (..\STM32F10x_FWLib\inc\stm32f10x_flash.h)(0x6B1BACC9)
 I (..\Iap_Upgrade\Reset_RAM.h)(0x6B1BACC9)
-I (..\USER\main.h)(0x6B1F6588)
+I (..\USER\main.h)(0x6B1F843B)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
 I (..\HARDWARE\delay.h)(0x6B1BE781)
@@ -659,6 +674,7 @@ I (..\IAP\iap_write_allbin.h)(0x6B1BACC9)
 I (..\IAP\iap_load_app.h)(0x6B1BACC9)
 I (..\IAP\UART_Upgrade.h)(0x6B1BACC9)
 I (..\HARDWARE\key.h)(0x6B1BACC9)
+I (..\HARDWARE\buzzer.h)(0x6B1F8456)
 I (..\HARDWARE\OLED.h)(0x6B1F6608)
 I (..\Com_Service\Com_Server.h)(0x6B1BACC9)
 I (..\Com_Service\Com_io.h)(0x6B1BACC9)
@@ -689,7 +705,7 @@ I (..\Iap_Upgrade\IAP_io.h)(0x6B1BACC9)
 I (..\HARDWARE\Watchdog.h)(0x6B1BACC9)
 I (..\Iap_Upgrade\App_sta.h)(0x6B1BACC9)
 I (..\Iap_Upgrade\Reset_RAM.h)(0x6B1BACC9)
-I (..\USER\main.h)(0x6B1F6588)
+I (..\USER\main.h)(0x6B1F843B)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
 I (..\HARDWARE\delay.h)(0x6B1BE781)
@@ -703,6 +719,7 @@ I (..\IAP\iap_write_allbin.h)(0x6B1BACC9)
 I (..\IAP\iap_load_app.h)(0x6B1BACC9)
 I (..\IAP\UART_Upgrade.h)(0x6B1BACC9)
 I (..\HARDWARE\key.h)(0x6B1BACC9)
+I (..\HARDWARE\buzzer.h)(0x6B1F8456)
 I (..\HARDWARE\OLED.h)(0x6B1F6608)
 I (..\Com_Service\Com_Server.h)(0x6B1BACC9)
 I (..\Com_Service\Com_io.h)(0x6B1BACC9)
@@ -747,7 +764,7 @@ I (..\HARDWARE\oled.h)(0x6B1F6608)
 I (..\Com_BIN_Service\Com_B_Server.h)(0x6B1F5614)
 I (..\Com_BIN_Service\Com_B_io_U3.h)(0x6B1F55C3)
 I (..\Com_BIN_Service\Com_B_Fifo_U3.h)(0x6B1F55C3)
-F (..\Iap_Upgrade\Iap_Upgrade.c)(0x6B1F5C36)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\iap_upgrade.o --omf_browse ..\obj\iap_upgrade.crf --depend ..\obj\iap_upgrade.d)
+F (..\Iap_Upgrade\Iap_Upgrade.c)(0x6B1F89A6)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\iap_upgrade.o --omf_browse ..\obj\iap_upgrade.crf --depend ..\obj\iap_upgrade.d)
 I (..\Iap_Upgrade\Boot_Config.h)(0x6B1BCC00)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
 I (..\HARDWARE\stmflash.h)(0x6B1BACC9)
@@ -787,7 +804,7 @@ I (..\Com_Service\Com_Fifo.h)(0x6B1BACC9)
 F (..\Iap_Upgrade\Reset_RAM.c)(0x6B1BACC9)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O2 --apcs=interwork --split_sections -I ..\USER -I ..\CORE -I ..\STM32F10x_FWLib\inc -I ..\SYSTEM -I ..\HARDWARE -I ..\MALLOC -I ..\UART_Server -I ..\PID -I ..\IAP -I ..\Pag_Manage -I ..\CAN_Analysis -I ..\Com_BIN_Service -I ..\Com_Service -I ..\Iap_Upgrade-I"D:\Program Files\keil_v5\ARM\RV31\INC"-I"D:\Program Files\keil_v5\ARM\INC\ST\STM32F10x"-D__UVISION_VERSION="543" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o ..\obj\reset_ram.o --omf_browse ..\obj\reset_ram.crf --depend ..\obj\reset_ram.d)
 I (..\Iap_Upgrade\Reset_RAM.h)(0x6B1BACC9)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
-I (..\USER\main.h)(0x6B1F6588)
+I (..\USER\main.h)(0x6B1F843B)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\stdio.h)(0x60252374)
 I (D:\Program Files\keil_v5\ARM\ARMCC\include\string.h)(0x6025237E)
 I (..\SYSTEM\sys.h)(0x6B1BACC9)
@@ -814,6 +831,7 @@ I (..\IAP\iap_load_app.h)(0x6B1BACC9)
 I (..\IAP\UART_Upgrade.h)(0x6B1BACC9)
 I (..\HARDWARE\Watchdog.h)(0x6B1BACC9)
 I (..\HARDWARE\key.h)(0x6B1BACC9)
+I (..\HARDWARE\buzzer.h)(0x6B1F8456)
 I (..\HARDWARE\OLED.h)(0x6B1F6608)
 I (..\Com_Service\Com_Server.h)(0x6B1BACC9)
 I (..\Com_Service\Com_io.h)(0x6B1BACC9)

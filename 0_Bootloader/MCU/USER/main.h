@@ -13,6 +13,7 @@
 #include "Watchdog.h"
 
 #include "key.h"
+#include "buzzer.h"
 #include "OLED.h"
 
 #include "Com_Server.h"

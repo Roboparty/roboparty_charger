@@ -17,7 +17,7 @@ void Pag_boot_timer_down(void)
 		Debug_SendString("Pag_boot_timer_down\r\n");
 		
 //		LCD_Clrear (0x00);  // 全屏填充 0x00
-//		LCD_P6x8Str(0, 7, "boot_timer_down");
+//		LCD_P6x8Str (0, 7, "boot_timer_down");
 		
 		// 校验固件CRC
 		uint8_t res = IAP_check_firmware ();
@@ -50,8 +50,8 @@ void Pag_boot_timer_down(void)
 	{
 		switch (key)
 		{
-			case Key_1		:		break;
-			case Key_1_L	:	Pag_load( Pag_PWER_ON );	break;
+//			case Key_1		:	Pag_load( Pag_download_PC );	break;
+//			case Key_1_L	:		break;
 
 			default:break;
 		}

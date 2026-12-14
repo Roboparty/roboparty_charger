@@ -519,6 +519,11 @@
               <FilePath>..\HARDWARE\led.c</FilePath>
             </File>
             <File>
+              <FileName>buzzer.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\buzzer.c</FilePath>
+            </File>
+            <File>
               <FileName>OLED.C</FileName>
               <FileType>1</FileType>
               <FilePath>..\HARDWARE\OLED.C</FilePath>

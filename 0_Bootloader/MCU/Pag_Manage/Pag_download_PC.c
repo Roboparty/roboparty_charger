@@ -24,7 +24,7 @@ void Pag_download_PC()
 		Debug_SendString("Pag_download_PC\r\n");
 		
 		LCD_Clrear (0x00);  // 全屏填充 0x00
-		LCD_P6x8Str(0, 0, "download_PC");
+		LCD_GBK16 (0, 0, "Firmware Upgrade");
 		
 //		HT1632C_text("Updt");
 

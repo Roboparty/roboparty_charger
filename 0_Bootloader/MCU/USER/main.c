@@ -53,7 +53,7 @@ int main(void)
 
 	TIM2_Int_Init(100, 7199);		// 定时器2，任务组10ms中断，100,7199
 	key_Init ();
-	
+	buzz_Init();
 	LCD_Init();
 	
 	Com_B_Init();
@@ -61,6 +61,19 @@ int main(void)
 	
 	Boot_Cfg_init();
 	App_sta_init();
+	
+	/* 如果是软件复位，则跳转到APP */
+	if( 0==Reset_RAM_check() )
+	{
+		switch( Reset_RAM->next_boot )
+		{
+			case next_boot_default	: Pag_load (Pag_PWER_ON); 			break;
+			case next_boot_fast		: Pag_load (Pag_load_app);			break;
+			case next_boot_Upgrade	: Pag_load (Pag_download_PC); 		break;
+			case next_bootloader	: Pag_load (Pag_download_PC); 		break;
+			default:  break;
+		}
+	}
 	
 	// 调试某个功能，不用请屏蔽
 //	test();
@@ -91,6 +104,9 @@ void test(void)
 		
 		/* 按键测试 */
 //		key_test ();
+		
+		/* 按键测试 */
+//		buzz_test();
 
 		/* IAP写入测试 */
 // 		iap_Write_Test();

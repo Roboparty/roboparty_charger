@@ -21,9 +21,9 @@ void Pag_PWER_ON(void)
 	{
 		Debug_SendString("Pag_POWER_ON\r\n");
 		
-		LCD_Clrear (0x00);  // 全屏填充 0x00
+//		LCD_Clrear (0x00);  // 全屏填充 0x00
 		LCD_show_logo();
-//		LCD_P6x8Str(0, 0, "POWER_ON");
+//		LCD_GBK16 (0, 0, "POWER_ON");
 
 //		HT1632C_icon_24x8(icon_water);
 

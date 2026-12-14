@@ -15,6 +15,7 @@
 "..\obj\stmflash.o"
 "..\obj\key.o"
 "..\obj\led.o"
+"..\obj\buzzer.o"
 "..\obj\oled.o"
 "..\obj\lcd_font.o"
 "..\obj\com_b_server.o"

@@ -22,6 +22,7 @@
 void App_sta_init (void)
 {
 	App1_sta_Read ();
+	App_sta_Print ();
 }
 
 /***********************************************************************
@@ -32,10 +33,10 @@ void App_sta_Print (void)
 	Debug_SendString("/**** App_sta ****/\r\n");
 
 	Debug_SendString("APP1\r\n");
-	Debug_SendString("  Addr    :   0x"); Debug_SendHex(8, FLASH_APP1_ADDR); Debug_SendString("\r\n");
-	Debug_SendString("  Size    :   "); Debug_SendDec(App1_sta.Size); Debug_SendString("/"); Debug_SendDec(APP1_Size); Debug_SendString(" Byte\r\n");
-	Debug_SendString("  OK      :   "); Debug_SendDec(App1_sta.OK); Debug_SendString("\r\n");
-	Debug_SendString("  CRC     :   0x"); Debug_SendHex(4, App1_sta.crc); Debug_SendString("\r\n");
+	Debug_SendString("  Addr    :   0x"); 	Debug_SendHex(8, FLASH_APP1_ADDR); Debug_SendString("\r\n");
+	Debug_SendString("  Size    :   "); 	Debug_SendDec(App1_sta.Size); 	Debug_SendString("/"); Debug_SendDec(APP1_Size); Debug_SendString(" Byte\r\n");
+	Debug_SendString("  OK      :   "); 	Debug_SendDec(App1_sta.OK); 	Debug_SendString("\r\n");
+	Debug_SendString("  CRC     :   0x"); 	Debug_SendHex(4, App1_sta.crc); Debug_SendString("\r\n");
 	Debug_SendString("\r\n");
 }
 
