@@ -539,19 +539,19 @@
               <FilePath>..\Com_BIN_Service\Com_B_Send_fun.c</FilePath>
             </File>
             <File>
-              <FileName>Com_B_io_U1.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Com_BIN_Service\Com_B_io_U1.c</FilePath>
-            </File>
-            <File>
-              <FileName>Com_B_Fifo_U1.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>..\Com_BIN_Service\Com_B_Fifo_U1.c</FilePath>
-            </File>
-            <File>
               <FileName>CRC16_Modbus.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Com_BIN_Service\CRC16_Modbus.c</FilePath>
+            </File>
+            <File>
+              <FileName>Com_B_Fifo_U3.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Com_BIN_Service\Com_B_Fifo_U3.c</FilePath>
+            </File>
+            <File>
+              <FileName>Com_B_io_U3.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Com_BIN_Service\Com_B_io_U3.c</FilePath>
             </File>
           </Files>
         </Group>

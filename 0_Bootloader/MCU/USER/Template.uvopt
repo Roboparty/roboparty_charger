@@ -534,8 +534,8 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Com_BIN_Service\Com_B_io_U1.c</PathWithFileName>
-      <FilenameWithoutPath>Com_B_io_U1.c</FilenameWithoutPath>
+      <PathWithFileName>..\Com_BIN_Service\CRC16_Modbus.c</PathWithFileName>
+      <FilenameWithoutPath>CRC16_Modbus.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
     </File>
@@ -546,8 +546,8 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Com_BIN_Service\Com_B_Fifo_U1.c</PathWithFileName>
-      <FilenameWithoutPath>Com_B_Fifo_U1.c</FilenameWithoutPath>
+      <PathWithFileName>..\Com_BIN_Service\Com_B_Fifo_U3.c</PathWithFileName>
+      <FilenameWithoutPath>Com_B_Fifo_U3.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
     </File>
@@ -558,8 +558,8 @@
       <tvExp>0</tvExp>
       <tvExpOptDlg>0</tvExpOptDlg>
       <bDave2>0</bDave2>
-      <PathWithFileName>..\Com_BIN_Service\CRC16_Modbus.c</PathWithFileName>
-      <FilenameWithoutPath>CRC16_Modbus.c</FilenameWithoutPath>
+      <PathWithFileName>..\Com_BIN_Service\Com_B_io_U3.c</PathWithFileName>
+      <FilenameWithoutPath>Com_B_io_U3.c</FilenameWithoutPath>
       <RteFlg>0</RteFlg>
       <bShared>0</bShared>
     </File>

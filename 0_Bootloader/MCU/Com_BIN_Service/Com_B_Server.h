@@ -2,13 +2,13 @@
 #define __Com_B_Server_H__
 
 #include "stdint.h"
-#include "Com_B_io_U1.h"
-#include "Com_B_Fifo_U1.h"
+#include "Com_B_io_U3.h"
+#include "Com_B_Fifo_U3.h"
 
 #define My_Role				Role_Robot_Master
 #define My_HardInfo			"Pubbo"
 
-#define Com_B_U1_read_len	(Com_B_Fifo_U1_Size)
+#define Com_B_U3_read_len	(Com_B_Fifo_U3_Size)
 
 
 /* 错误类型定义 */
@@ -86,8 +86,8 @@ typedef enum
 typedef struct
 {
 	/* 接收缓存 */
-	char read_U1_data[Com_B_U1_read_len];
-	uint16_t read_U1_n;
+	char read_U3_data[Com_B_U3_read_len];
+	uint16_t read_U3_n;
 
 	/* 数据包 */
 	uint16_t		Len;		// 数据包长度，从包头到校验的字节长度
@@ -142,9 +142,7 @@ extern Com_B_Upgrade_t Com_B_Upgrade;
 extern Com_B_Upgrade_t Com_B_OTA;
 
 void Com_B_Init(void);//初始化
-void Com_B_U1_Server (void);
-void Com_B_U4_Server (void);
-void Com_B_BLE_Server (void);
+void Com_B_U3_Server (void);
 
 void Com_B_send_pack (Com_B_Role_em Role_TX, Com_B_Role_em Role_RX, Com_B_CMD_em CMD, const uint8_t *data, uint16_t len);
 void Com_B_send_ACK(Com_B_Role_em Role_TX, Com_B_Role_em Role_RX, Com_B_CMD_em CMD, uint16_t num, uint16_t crc);

@@ -22,11 +22,11 @@
 * 定义Flash区间
 * 应用程序启动地址,偏移量为 0x200（512） 的整数倍
 *  |    Boot     |     APP1    |     APP1_bk   | PicoC  |     预留      |
-*  |-----14------|-----40-----|
-*  0             14          64 KB
+*  |-----16------|-----48-----|
+*  0             16          64 KB
 *********************************************************************************/
-#define Boot_Size				(14*1024)  									// BootLoader大小
-#define APP1_Size				(50*1024)  									// 运行固件
+#define Boot_Size				(16*1024)  									// BootLoader大小
+#define APP1_Size				(48*1024)  									// 运行固件
 
 #define FLASH_Boot_ADDR			(FLASH_BASE)  								// BootLoader
 #define FLASH_APP1_ADDR			(FLASH_BASE + Boot_Size) 					// 第1个APP起始地址

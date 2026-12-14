@@ -9,9 +9,13 @@
 *	RAM  : 20 KByte
 *
 * 资源分配：
-*	调试串口 - UART1				（已校验）
-*		TX : PA.9					（已校验）
-*		RX : PA.10					（已校验）
+*	通信串口 - UART3 - 115200		（已校验）
+*		TX : PB10					（已校验）
+*		RX : PB11					（已校验）
+*
+*	485串口 - UART1 - 115200		（未使用）
+*		TX : PA.9					（未使用）
+*		RX : PA.10					（未使用）
 *
 *	时间轴定时器 - TIM2				（已校验）
 *		时间单位 : 10ms	
@@ -42,10 +46,10 @@ int main(void)
 {	
 	delay_init();	    	 		// 延时函数初始化
 
-	UART3_rec_hook = Com_B_U1_rec_byte;
+	UART3_rec_hook = Com_B_U3_rec_byte;
 	UART3_init(115200);	 			// 串口初始化为115200
 		Debug_SendString("\fRoboParty\r\n");
-	TIM3_Int_Init(50, 7199);		// 定时器3，时间5ms，用于通信协议分帧
+	TIM3_Int_Init(30, 7199);		// 定时器3，时间3ms，用于通信协议分帧
 
 	TIM2_Int_Init(100, 7199);		// 定时器2，任务组10ms中断，100,7199
 	key_Init ();
@@ -63,7 +67,7 @@ int main(void)
 	
 	while(1)
 	{
-		Com_B_U1_Server ();			// 通信解析 服务
+		Com_B_U3_Server ();			// 通信解析 服务
 		Com_Server ();				// 通信解析 服务
 		PagManage();				// 页面管理
 		FeedWatchdog();				// 看门狗喂狗

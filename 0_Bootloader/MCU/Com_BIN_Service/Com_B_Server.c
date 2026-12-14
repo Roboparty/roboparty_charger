@@ -7,7 +7,7 @@
 #include "Com_B_Server.h"
 #include "COM_B_fun.h"
 #include "Com_B_Send_fun.h"
-#include "Com_B_io_U1.h"
+#include "Com_B_io_U3.h"
 #include "CRC16_Modbus.h"
 #include "string.h"
 #include "stdio.h"
@@ -24,7 +24,7 @@ Com_B_Upgrade_t Com_B_Upgrade;
 ***********************************************************************/
 void Com_B_Init(void)
 {
-	Com_B_Fifo_U1_Init (&Com_B_Fifo_U1);
+	Com_B_Fifo_U3_Init (&Com_B_Fifo_U3);
 	
 	memset(&Com_B_pack,    0, sizeof Com_B_pack);
 	memset(&Com_B_Upgrade, 0, sizeof Com_B_Upgrade);
@@ -35,7 +35,7 @@ void Com_B_Init(void)
 /***********************************************************************
 *
 ***********************************************************************/
-void Com_B_U1_Server(void)
+void Com_B_U3_Server(void)
 {
 	// 从fifo中读取数据，遇到帧尾则解析
 	uint8_t res;
@@ -44,26 +44,26 @@ void Com_B_U1_Server(void)
 
 	do
 	{
-		res = Com_B_Fifo_U1_Out (&Com_B_Fifo_U1, &byte);
-		if (res == Com_B_Fifo_U1_OperateOk)
+		res = Com_B_Fifo_U3_Out (&Com_B_Fifo_U3, &byte);
+		if (res == Com_B_Fifo_U3_OperateOk)
 		{
-			Com_B_pack.debug = "Com_B_Fifo_U1_OperateOk";
-			Com_B_pack.read_U1_data[Com_B_pack.read_U1_n] = byte;
-			Com_B_pack.read_U1_n++;
-			if (Com_B_pack.read_U1_n >= Com_B_U1_read_len) // 超出，丢弃帧
+			Com_B_pack.debug = "Com_B_Fifo_U3_OperateOk";
+			Com_B_pack.read_U3_data[Com_B_pack.read_U3_n] = byte;
+			Com_B_pack.read_U3_n++;
+			if (Com_B_pack.read_U3_n >= Com_B_U3_read_len) // 超出，丢弃帧
 			{
-				Com_B_pack.debug = ">= Com_B_U1_read_len";
-				memset ((void*) Com_B_pack.read_U1_data, 0, Com_B_U1_read_len);
-				Com_B_pack.read_U1_n = 0;
+				Com_B_pack.debug = ">= Com_B_U3_read_len";
+				memset ((void*) Com_B_pack.read_U3_data, 0, Com_B_U3_read_len);
+				Com_B_pack.read_U3_n = 0;
 			}
 		}
-	} while (res == Com_B_Fifo_U1_OperateOk);
+	} while (res == Com_B_Fifo_U3_OperateOk);
 	// 此处可以清fifo
 
-	if( Com_B_U1_rev_ok && Com_B_pack.read_U1_n>=10)	// 满足一帧条件
+	if( Com_B_U3_rev_ok && Com_B_pack.read_U3_n>=10)	// 满足一帧条件
 	{
-		Com_B_U1_rev_ok = 0;
-		Com_B_pack.debug = "Com_B_U1_rev_ok";
+		Com_B_U3_rev_ok = 0;
+		Com_B_pack.debug = "Com_B_U3_rev_ok";
 
 		// 解析出数据包内容
 		Com_B_RES_em Res;
@@ -73,11 +73,11 @@ void Com_B_U1_Server(void)
 		do
 		{
 			Com_B_pack.debug = "FindBegin";
-			begin = Com_B_FindPackBegin(Com_B_pack.read_U1_data, Com_B_pack.read_U1_n);
+			begin = Com_B_FindPackBegin(Com_B_pack.read_U3_data, Com_B_pack.read_U3_n);
 			if( begin )	// 找到 开始标志 与 结束标志
 			{
-				Com_B_pack.debug = "Com_B_U1_Analyze";
-				Res = Com_B_Analyze (begin, Com_B_pack.read_U1_n, &len_useful);
+				Com_B_pack.debug = "Com_B_U3_Analyze";
+				Res = Com_B_Analyze (begin, Com_B_pack.read_U3_n, &len_useful);
 				if( Res == RES_short_length )					// 长度不够
 				{
 					//Com_B_timer_start();
@@ -93,7 +93,7 @@ void Com_B_U1_Server(void)
 					}
 					else
 					{
-						uint16_t len_max = Com_B_U1_read_len - (begin-Com_B_pack.read_U1_data);
+						uint16_t len_max = Com_B_U3_read_len - (begin-Com_B_pack.read_U3_data);
 						if(len_useful > len_max )
 						{
 							len_useful = len_max;
@@ -108,8 +108,8 @@ void Com_B_U1_Server(void)
 		}while(begin);
 
 		Com_B_pack.debug = "memset Com_B_pack";
-		memset ((void*) Com_B_pack.read_U1_data, 0, Com_B_U1_read_len);
-		Com_B_pack.read_U1_n = 0;
+		memset ((void*) Com_B_pack.read_U3_data, 0, Com_B_U3_read_len);
+		Com_B_pack.read_U3_n = 0;
 	}
 }
 

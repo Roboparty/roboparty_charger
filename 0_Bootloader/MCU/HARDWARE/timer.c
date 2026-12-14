@@ -96,13 +96,13 @@ void TIM3_Int_Init(u16 arr, u16 psc)
 ***********************************************************************/
 void TIM3_IRQHandler(void)   //TIM3中断
 {
-	void Com_B_U1_timer_handler(void);
+	void Com_B_U3_timer_handler(void);
 
 	if (TIM_GetITStatus(TIM3, TIM_IT_Update) != RESET) //检查指定的TIM中断发生与否:TIM 中断源 
 	{
 		TIM_ClearITPendingBit(TIM3, TIM_IT_Update  );  //清除TIMx的中断待处理位:TIM 中断源 
 		// 以下为用户代码
-		Com_B_U1_timer_handler ();
+		Com_B_U3_timer_handler ();
 	}
 }
 
