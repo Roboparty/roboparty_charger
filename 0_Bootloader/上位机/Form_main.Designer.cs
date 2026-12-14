@@ -68,10 +68,7 @@
             通信协议分析助手ToolStripMenuItem = new ToolStripMenuItem();
             调试助手PIDPToolStripMenuItem = new ToolStripMenuItem();
             固件升级GToolStripMenuItem = new ToolStripMenuItem();
-            机器人固件升级ToolStripMenuItem = new ToolStripMenuItem();
             bootloader升级LToolStripMenuItem = new ToolStripMenuItem();
-            编程工具BToolStripMenuItem = new ToolStripMenuItem();
-            c语言编程CToolStripMenuItem = new ToolStripMenuItem();
             设置SToolStripMenuItem = new ToolStripMenuItem();
             默认启动项设置ToolStripMenuItem = new ToolStripMenuItem();
             调试DToolStripMenuItem = new ToolStripMenuItem();
@@ -80,11 +77,22 @@
             帮助HToolStripMenuItem = new ToolStripMenuItem();
             关于AToolStripMenuItem = new ToolStripMenuItem();
             tabPage_主机调试 = new TabPage();
+            pictureBox_demo = new PictureBox();
+            progressBar_升级 = new ProgressBar();
+            label_升级进度 = new Label();
+            label5 = new Label();
+            TextBox_升级日志 = new RichTextBox();
+            textBox_固件文件 = new TextBox();
+            label6 = new Label();
+            bt_选择升级文件 = new Button();
+            bt_升级 = new Button();
             TabCont = new TabControl();
             timer_com_open = new System.Windows.Forms.Timer(components);
             groupBox3.SuspendLayout();
             statusStrip.SuspendLayout();
             menuStrip.SuspendLayout();
+            tabPage_主机调试.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox_demo).BeginInit();
             TabCont.SuspendLayout();
             SuspendLayout();
             // 
@@ -254,7 +262,7 @@
             statusStrip.Location = new Point(0, 969);
             statusStrip.Name = "statusStrip";
             statusStrip.Padding = new Padding(2, 0, 26, 0);
-            statusStrip.Size = new Size(1611, 37);
+            statusStrip.Size = new Size(1459, 37);
             statusStrip.TabIndex = 7;
             statusStrip.Text = "statusStrip1";
             // 
@@ -342,11 +350,11 @@
             // menuStrip
             // 
             menuStrip.ImageScalingSize = new Size(28, 28);
-            menuStrip.Items.AddRange(new ToolStripItem[] { 文件FToolStripMenuItem, 窗口WToolStripMenuItem, 固件升级GToolStripMenuItem, 编程工具BToolStripMenuItem, 设置SToolStripMenuItem, 调试DToolStripMenuItem, 帮助HToolStripMenuItem });
+            menuStrip.Items.AddRange(new ToolStripItem[] { 文件FToolStripMenuItem, 窗口WToolStripMenuItem, 固件升级GToolStripMenuItem, 设置SToolStripMenuItem, 调试DToolStripMenuItem, 帮助HToolStripMenuItem });
             menuStrip.Location = new Point(0, 0);
             menuStrip.Name = "menuStrip";
             menuStrip.Padding = new Padding(11, 3, 0, 3);
-            menuStrip.Size = new Size(1611, 38);
+            menuStrip.Size = new Size(1459, 39);
             menuStrip.TabIndex = 8;
             menuStrip.Text = "menuStrip1";
             // 
@@ -354,7 +362,7 @@
             // 
             文件FToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 新建NToolStripMenuItem, 打开OToolStripMenuItem, 保存SToolStripMenuItem, 退出QToolStripMenuItem });
             文件FToolStripMenuItem.Name = "文件FToolStripMenuItem";
-            文件FToolStripMenuItem.Size = new Size(97, 32);
+            文件FToolStripMenuItem.Size = new Size(97, 33);
             文件FToolStripMenuItem.Text = "文件(&F)";
             // 
             // 新建NToolStripMenuItem
@@ -387,7 +395,7 @@
             // 
             窗口WToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 通信协议分析助手ToolStripMenuItem, 调试助手PIDPToolStripMenuItem });
             窗口WToolStripMenuItem.Name = "窗口WToolStripMenuItem";
-            窗口WToolStripMenuItem.Size = new Size(107, 32);
+            窗口WToolStripMenuItem.Size = new Size(107, 33);
             窗口WToolStripMenuItem.Text = "工具(&W)";
             // 
             // 通信协议分析助手ToolStripMenuItem
@@ -405,44 +413,23 @@
             // 
             // 固件升级GToolStripMenuItem
             // 
-            固件升级GToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 机器人固件升级ToolStripMenuItem, bootloader升级LToolStripMenuItem });
+            固件升级GToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { bootloader升级LToolStripMenuItem });
             固件升级GToolStripMenuItem.Name = "固件升级GToolStripMenuItem";
-            固件升级GToolStripMenuItem.Size = new Size(144, 32);
+            固件升级GToolStripMenuItem.Size = new Size(144, 33);
             固件升级GToolStripMenuItem.Text = "固件升级(&G)";
-            // 
-            // 机器人固件升级ToolStripMenuItem
-            // 
-            机器人固件升级ToolStripMenuItem.Name = "机器人固件升级ToolStripMenuItem";
-            机器人固件升级ToolStripMenuItem.Size = new Size(307, 40);
-            机器人固件升级ToolStripMenuItem.Text = "机器人固件升级(&G)";
-            机器人固件升级ToolStripMenuItem.Click += 机器人固件升级ToolStripMenuItem_Click;
             // 
             // bootloader升级LToolStripMenuItem
             // 
             bootloader升级LToolStripMenuItem.Name = "bootloader升级LToolStripMenuItem";
-            bootloader升级LToolStripMenuItem.Size = new Size(307, 40);
+            bootloader升级LToolStripMenuItem.Size = new Size(315, 40);
             bootloader升级LToolStripMenuItem.Text = "Bootloader升级(&L)";
             bootloader升级LToolStripMenuItem.Click += bootloader升级LToolStripMenuItem_Click;
-            // 
-            // 编程工具BToolStripMenuItem
-            // 
-            编程工具BToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { c语言编程CToolStripMenuItem });
-            编程工具BToolStripMenuItem.Name = "编程工具BToolStripMenuItem";
-            编程工具BToolStripMenuItem.Size = new Size(141, 32);
-            编程工具BToolStripMenuItem.Text = "编程工具(&B)";
-            // 
-            // c语言编程CToolStripMenuItem
-            // 
-            c语言编程CToolStripMenuItem.Name = "c语言编程CToolStripMenuItem";
-            c语言编程CToolStripMenuItem.Size = new Size(255, 40);
-            c语言编程CToolStripMenuItem.Text = "C语言编程(&C)";
-            c语言编程CToolStripMenuItem.Click += c语言编程CToolStripMenuItem_Click;
             // 
             // 设置SToolStripMenuItem
             // 
             设置SToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 默认启动项设置ToolStripMenuItem });
             设置SToolStripMenuItem.Name = "设置SToolStripMenuItem";
-            设置SToolStripMenuItem.Size = new Size(98, 32);
+            设置SToolStripMenuItem.Size = new Size(98, 33);
             设置SToolStripMenuItem.Text = "设置(&S)";
             // 
             // 默认启动项设置ToolStripMenuItem
@@ -456,7 +443,7 @@
             // 
             调试DToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 文本框TToolStripMenuItem, 折线图SToolStripMenuItem });
             调试DToolStripMenuItem.Name = "调试DToolStripMenuItem";
-            调试DToolStripMenuItem.Size = new Size(102, 32);
+            调试DToolStripMenuItem.Size = new Size(102, 33);
             调试DToolStripMenuItem.Text = "调试(&D)";
             // 
             // 文本框TToolStripMenuItem
@@ -477,7 +464,7 @@
             // 
             帮助HToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 关于AToolStripMenuItem });
             帮助HToolStripMenuItem.Name = "帮助HToolStripMenuItem";
-            帮助HToolStripMenuItem.Size = new Size(102, 32);
+            帮助HToolStripMenuItem.Size = new Size(102, 33);
             帮助HToolStripMenuItem.Text = "帮助(&H)";
             // 
             // 关于AToolStripMenuItem
@@ -489,14 +476,116 @@
             // 
             // tabPage_主机调试
             // 
+            tabPage_主机调试.Controls.Add(pictureBox_demo);
+            tabPage_主机调试.Controls.Add(progressBar_升级);
+            tabPage_主机调试.Controls.Add(label_升级进度);
+            tabPage_主机调试.Controls.Add(label5);
+            tabPage_主机调试.Controls.Add(TextBox_升级日志);
+            tabPage_主机调试.Controls.Add(textBox_固件文件);
+            tabPage_主机调试.Controls.Add(label6);
+            tabPage_主机调试.Controls.Add(bt_选择升级文件);
+            tabPage_主机调试.Controls.Add(bt_升级);
             tabPage_主机调试.Location = new Point(4, 37);
             tabPage_主机调试.Margin = new Padding(6, 5, 6, 5);
             tabPage_主机调试.Name = "tabPage_主机调试";
             tabPage_主机调试.Padding = new Padding(6, 5, 6, 5);
-            tabPage_主机调试.Size = new Size(1138, 860);
+            tabPage_主机调试.Size = new Size(972, 860);
             tabPage_主机调试.TabIndex = 0;
             tabPage_主机调试.Text = "固件升级";
             tabPage_主机调试.UseVisualStyleBackColor = true;
+            tabPage_主机调试.Click += tabPage_主机调试_Click;
+            // 
+            // pictureBox_demo
+            // 
+            pictureBox_demo.BackColor = Color.White;
+            pictureBox_demo.Location = new Point(778, 678);
+            pictureBox_demo.Margin = new Padding(6, 5, 6, 5);
+            pictureBox_demo.Name = "pictureBox_demo";
+            pictureBox_demo.Size = new Size(150, 150);
+            pictureBox_demo.TabIndex = 68;
+            pictureBox_demo.TabStop = false;
+            pictureBox_demo.Click += bt_升级_Click;
+            // 
+            // progressBar_升级
+            // 
+            progressBar_升级.Location = new Point(155, 98);
+            progressBar_升级.Margin = new Padding(6, 5, 6, 5);
+            progressBar_升级.Name = "progressBar_升级";
+            progressBar_升级.Size = new Size(630, 38);
+            progressBar_升级.TabIndex = 64;
+            // 
+            // label_升级进度
+            // 
+            label_升级进度.AutoSize = true;
+            label_升级进度.Location = new Point(78, 103);
+            label_升级进度.Margin = new Padding(6, 0, 6, 0);
+            label_升级进度.Name = "label_升级进度";
+            label_升级进度.Size = new Size(43, 28);
+            label_升级进度.TabIndex = 65;
+            label_升级进度.Text = "0%";
+            label_升级进度.TextAlign = ContentAlignment.TopCenter;
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Location = new Point(30, 103);
+            label5.Margin = new Padding(6, 0, 6, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(54, 28);
+            label5.TabIndex = 67;
+            label5.Text = "进度";
+            // 
+            // TextBox_升级日志
+            // 
+            TextBox_升级日志.Font = new Font("Microsoft YaHei UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            TextBox_升级日志.Location = new Point(30, 166);
+            TextBox_升级日志.Margin = new Padding(6, 5, 6, 5);
+            TextBox_升级日志.Name = "TextBox_升级日志";
+            TextBox_升级日志.Size = new Size(910, 675);
+            TextBox_升级日志.TabIndex = 66;
+            TextBox_升级日志.Text = "";
+            // 
+            // textBox_固件文件
+            // 
+            textBox_固件文件.Location = new Point(155, 31);
+            textBox_固件文件.Margin = new Padding(6, 5, 6, 5);
+            textBox_固件文件.Name = "textBox_固件文件";
+            textBox_固件文件.ReadOnly = true;
+            textBox_固件文件.Size = new Size(626, 34);
+            textBox_固件文件.TabIndex = 62;
+            textBox_固件文件.Text = "C:\\Users\\DELL\\work_wxw\\mobilerobot\\SW\\2_APP\\Debug\\AT32F403A_DEMO.bin";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(30, 37);
+            label6.Margin = new Padding(6, 0, 6, 0);
+            label6.Name = "label6";
+            label6.Size = new Size(96, 28);
+            label6.TabIndex = 63;
+            label6.Text = "选择文件";
+            // 
+            // bt_选择升级文件
+            // 
+            bt_选择升级文件.Location = new Point(795, 31);
+            bt_选择升级文件.Margin = new Padding(6, 5, 6, 5);
+            bt_选择升级文件.Name = "bt_选择升级文件";
+            bt_选择升级文件.Size = new Size(149, 38);
+            bt_选择升级文件.TabIndex = 61;
+            bt_选择升级文件.Text = "选择文件";
+            bt_选择升级文件.UseVisualStyleBackColor = true;
+            bt_选择升级文件.Click += bt_选择升级文件_Click;
+            // 
+            // bt_升级
+            // 
+            bt_升级.Location = new Point(795, 98);
+            bt_升级.Margin = new Padding(6, 5, 6, 5);
+            bt_升级.Name = "bt_升级";
+            bt_升级.Size = new Size(149, 38);
+            bt_升级.TabIndex = 60;
+            bt_升级.Text = "升级(F7)";
+            bt_升级.UseVisualStyleBackColor = true;
+            bt_升级.Click += bt_升级_Click;
             // 
             // TabCont
             // 
@@ -505,7 +594,7 @@
             TabCont.Margin = new Padding(6, 5, 6, 5);
             TabCont.Name = "TabCont";
             TabCont.SelectedIndex = 0;
-            TabCont.Size = new Size(1146, 901);
+            TabCont.Size = new Size(980, 901);
             TabCont.TabIndex = 10;
             TabCont.SelectedIndexChanged += TabCont_SelectedIndexChanged;
             // 
@@ -519,7 +608,7 @@
             // 
             AutoScaleDimensions = new SizeF(13F, 28F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1611, 1006);
+            ClientSize = new Size(1459, 1006);
             Controls.Add(TabCont);
             Controls.Add(statusStrip);
             Controls.Add(menuStrip);
@@ -529,7 +618,7 @@
             Margin = new Padding(6, 5, 6, 5);
             Name = "Form_main";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Pubbo 上位机";
+            Text = "萝博RP1充电座上位机";
             FormClosing += Form1_FormClosing;
             Load += Form1_Load;
             SizeChanged += Form_main_SizeChanged;
@@ -539,6 +628,9 @@
             statusStrip.PerformLayout();
             menuStrip.ResumeLayout(false);
             menuStrip.PerformLayout();
+            tabPage_主机调试.ResumeLayout(false);
+            tabPage_主机调试.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox_demo).EndInit();
             TabCont.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
@@ -578,9 +670,6 @@
         public RichTextBox textBox_接收;
         private ToolStripProgressBar tS_ProgressBar;
         private ToolStripMenuItem 固件升级GToolStripMenuItem;
-        private ToolStripMenuItem 编程工具BToolStripMenuItem;
-        private ToolStripMenuItem c语言编程CToolStripMenuItem;
-        private ToolStripMenuItem 机器人固件升级ToolStripMenuItem;
         private ToolStripMenuItem bootloader升级LToolStripMenuItem;
         private ToolStripMenuItem 通信协议分析助手ToolStripMenuItem;
         private ToolStripMenuItem 默认启动项设置ToolStripMenuItem;
@@ -602,5 +691,14 @@
         private ToolStripStatusLabel toolStripStatusLabel6;
         private Label label29;
         private PictureBox pictureBox1;
+        private PictureBox pictureBox_demo;
+        private ProgressBar progressBar_升级;
+        private Label label_升级进度;
+        private Label label5;
+        private RichTextBox TextBox_升级日志;
+        private TextBox textBox_固件文件;
+        private Label label6;
+        private Button bt_选择升级文件;
+        private Button bt_升级;
     }
 }

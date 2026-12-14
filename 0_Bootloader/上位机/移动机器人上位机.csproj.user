@@ -22,13 +22,7 @@
     <Compile Update="Form_Upgrade_Bootloader.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="Form_Prog_c_lang.cs">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Update="Form_main.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Form_Upgrade_Robot.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>

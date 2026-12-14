@@ -740,16 +740,9 @@ End:
                 case CMD_em.CMD_AskSta: res = CMD_Fun_AskSta(Role_TX, data, len); break;
                 case CMD_em.CMD_RspAskSta: res = CMD_Fun_RspAskSta(Role_TX, data, len); break;
 
-                case CMD_em.CMD_Set: res = CMD_Fun_Set(Role_TX, data, len); break;
-                case CMD_em.CMD_RT_set: res = CMD_Fun_RT_set(Role_TX, data, len); break;
-
-                case CMD_em.CMD_Upgrade_Begin: res = CMD_Fun_Upgrade_Begin(Role_TX, data, len); break;
-                case CMD_em.CMD_Upgrade_data: res = CMD_Fun_Upgrade_data(Role_TX, data, len); break;
-                case CMD_em.CMD_Upgrade_End: res = CMD_Fun_Upgrade_End(Role_TX, data, len); break;
-
-                case CMD_em.CMD_OTA_Begin: res = CMD_Fun_OTA_Begin(Role_TX, data, len); break;
-                case CMD_em.CMD_OTA_data: res = CMD_Fun_OTA_data(Role_TX, data, len); break;
-                case CMD_em.CMD_OTA_End: res = CMD_Fun_OTA_End(Role_TX, data, len); break;
+//                case CMD_em.CMD_Upgrade_Begin: res = CMD_Fun_Upgrade_Begin(Role_TX, data, len); break;
+//                case CMD_em.CMD_Upgrade_data: res = CMD_Fun_Upgrade_data(Role_TX, data, len); break;
+//                case CMD_em.CMD_Upgrade_End: res = CMD_Fun_Upgrade_End(Role_TX, data, len); break;
 
                 case CMD_em.CMD_text: res = CMD_Fun_text(Role_TX, data, len); break;
 
@@ -925,15 +918,6 @@ End:
                     Form_main.form_main.textBox_接收_add("Emoji屏信息: " + HardInfo + "\r\n");
                     break;
 
-                case Role_em.Role_Remote_1:
-                    BtRmt.RmtVersion0 = data_use[0];
-                    BtRmt.RmtVersion1 = data_use[1];
-                    BtRmt.RmtVersion_ok = 1;
-                    HardInfo = BtRmt.RmtVersion0.ToString() + "." + BtRmt.RmtVersion1.ToString();
-//                    Form_main.form_main.textBox_接收_add("遥控器信息: " + HardInfo + "\r\n");
-
-                    break;
-
                 case Role_em.Role_Remote_2: ; break;
                 case Role_em.Role_Remote_3: ; break;
                 case Role_em.Role_Phone_bt: ; break;
@@ -966,7 +950,7 @@ End:
             switch (Role_TX)
             {
                 case Role_em.Role_Robot:        CMD_Fun_RspAskSta_Robot_Master(data, len); break;
-                case Role_em.Role_Screen:       CMD_Fun_RspAskSta_Screen(data, len); break;
+//                case Role_em.Role_Screen:       CMD_Fun_RspAskSta_Screen(data, len); break;
                 case Role_em.Role_Remote_1:     break;
                 case Role_em.Role_Remote_2:     break;
                 case Role_em.Role_Remote_3:     break;
@@ -1050,9 +1034,7 @@ End:
             Sta_Robot_Pubbo_2.charge_full = ((temp_s32 & BIT22) > 0) ? true : false;
             Sta_Robot_Pubbo_2.voltage_USB = (temp_s32 >> 11) & 0x7ff;
             Sta_Robot_Pubbo_2.voltage_bat = temp_s32 & 0x7ff;
-
-            public int frame_count;
-        };
+        }
 
         /***********************************************************************
          * text
