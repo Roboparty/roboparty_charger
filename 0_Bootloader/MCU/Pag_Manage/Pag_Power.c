@@ -40,11 +40,11 @@ void Pag_PWER_ON(void)
 	/* 按键响应 */
 
 	/* 定时刷新策略 */
-	if( PagMge.time_refresh < GetTime_100ms() )
-	{
-		PagMge.time_refresh = GetTime_100ms() + 4;
-		PagMge.Data_Refresh = 1;
-	}
+//	if( PagMge.time_refresh < GetTime_100ms() )
+//	{
+//		PagMge.time_refresh = GetTime_100ms() + 4;
+//		PagMge.Data_Refresh = 1;
+//	}
 
 	/* 定时跳转策略 */
 	if( PagMge.time_jump < GetTime_100ms() )

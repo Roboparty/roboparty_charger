@@ -70,7 +70,7 @@ void Pag_boot_timer_down(void)
 	if( PagMge.time_jump < GetTime_100ms() )
 	{
 		PagMge.time_jump = GetTime_100ms() + 30*10;
-		Pag_load( Pag_desktop );
+		Pag_load( Pag_download_PC );
 	}
 
 	/* 页面关闭 */

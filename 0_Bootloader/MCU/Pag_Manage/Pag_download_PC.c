@@ -30,6 +30,7 @@ void Pag_download_PC()
 		
 		LCD_Clrear (0x00);  // 全屏填充 0x00
 		LCD_GBK16 (0, 0, "Upgrade");
+		LCD_GBK16 (96, 0, "-");
 		LCD_GBK16 (120, 0, "%");
 		
 		// 进度条

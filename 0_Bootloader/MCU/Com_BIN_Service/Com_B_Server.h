@@ -6,7 +6,7 @@
 #include "Com_B_Fifo_U3.h"
 
 #define My_Role				Role_Robot_Master
-#define My_HardInfo			"Pubbo"
+#define My_HardInfo			"RpChge"
 
 #define Com_B_U3_read_len	(Com_B_Fifo_U3_Size)
 
@@ -44,7 +44,6 @@ typedef enum
 	/* ACK */
 	CMD_NAK					= 0x00AB,	// 通用no应答指令
 	CMD_ACK					= 0x00AC,	// 通用应答指令
-	CMD_BT_STA				= 0x00BE,	// 蓝牙状态帧
 
 	/* DevInfo */
 	CMD_AskDevInfo			= 0x0000,	// 询问设备信息
@@ -54,28 +53,10 @@ typedef enum
 	CMD_AskSta				= 0x0001,	// 询问状态帧
 	CMD_RspAskSta			= 0x8001,	// 回复状态帧
 
-	/* OTA */
-	CMD_OTA_Begin			= 0x00A0,	// 蓝牙设备发出的OTA 开始，128
-	CMD_OTA_data			= 0x00A1,	// 蓝牙设备发出的OTA ing
-	CMD_OTA_End				= 0x00A2,	// 蓝牙设备发出的OTA 结束
-
 	/* Upgrade */
 	CMD_Upgrade_Begin		= 0x00B0,	// 机器人主机升级 开始，1024
 	CMD_Upgrade_data		= 0x00B1,	// 机器人主机升级 ing
 	CMD_Upgrade_End			= 0x00B2,	// 机器人主机升级 结束
-
-	/* Voice_Upgrade */
-	CMD_Voice_Upgrade_Begin		= 0x00C0,	// 语音芯片Upgrade 开始，1024
-	CMD_Voice_Upgrade_data		= 0x00C1,	// 语音芯片Upgrade ing
-	CMD_Voice_Upgrade_End		= 0x00C2,	// 语音芯片Upgrade 结束
-
-	/* Voice_OTA */
-	CMD_Voice_OTA_Begin			= 0x00CA,	// 语音芯片OTA 开始，128
-	CMD_Voice_OTA_data			= 0x00CB,	// 语音芯片OTA ing
-	CMD_Voice_OTA_End			= 0x00CC,	// 语音芯片OTA 结束
-
-	/* BT_Prog */
-	CMD_BT_Prog					= 0xBE00,	// 蓝牙遥控编程
 
 	/* text */
 	CMD_text					= 0x00F7,	// 文本指令

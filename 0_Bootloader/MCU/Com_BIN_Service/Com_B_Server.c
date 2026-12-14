@@ -385,7 +385,7 @@ Com_B_RES_em Com_B_Analyze(uint8_t *begin, uint16_t len, uint16_t *len_useful)
 			case CMD_NAK:				res = CMD_Fun_NACK (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);				break;
 			case CMD_ACK:				res = CMD_Fun_ACK (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);				break;
 
-//			case CMD_AskDevInfo:		res = CMD_Fun_AskDevInfo (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);			break;
+			case CMD_AskDevInfo:		res = CMD_Fun_AskDevInfo (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);			break;
 			case CMD_RspAskDevInfo:		res = CMD_Fun_RspAskDevInfo (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);			break;
 
 //			case CMD_AskSta:			res = CMD_Fun_AskSta (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);		break;
@@ -394,10 +394,6 @@ Com_B_RES_em Com_B_Analyze(uint8_t *begin, uint16_t len, uint16_t *len_useful)
 			case CMD_Upgrade_Begin:		res = CMD_Fun_Upgrade_Begin (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);	break;
 			case CMD_Upgrade_data:		res = CMD_Fun_Upgrade_data (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);	break;
 			case CMD_Upgrade_End:		res = CMD_Fun_Upgrade_End (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);		break;
-
-//			case CMD_OTA_Begin:			res = CMD_Fun_OTA_Begin (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);		break;
-//			case CMD_OTA_data:			res = CMD_Fun_OTA_data (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);		break;
-//			case CMD_OTA_End:			res = CMD_Fun_OTA_End (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);			break;
 
 			case CMD_text:				res = CMD_Fun_text (Com_B_pack.Role_TX, Com_B_DATA, Com_B_LEN);				break;
 

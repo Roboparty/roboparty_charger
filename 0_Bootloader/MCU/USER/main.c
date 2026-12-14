@@ -53,7 +53,7 @@ int main(void)
 
 	TIM2_Int_Init(100, 7199);		// 定时器2，任务组10ms中断，100,7199
 	key_Init ();
-	buzz_Init();
+//	buzz_Init();
 	LCD_Init();
 	
 	Com_B_Init();
@@ -73,6 +73,7 @@ int main(void)
 			case next_bootloader	: Pag_load (Pag_download_PC); 		break;
 			default:  break;
 		}
+		Reset_RAM_disable ();								// 立即清标志，避免下次复位再次进入升级页
 	}
 	
 	// 调试某个功能，不用请屏蔽
