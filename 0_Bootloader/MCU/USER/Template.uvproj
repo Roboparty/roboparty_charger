@@ -518,6 +518,16 @@
               <FileType>1</FileType>
               <FilePath>..\HARDWARE\led.c</FilePath>
             </File>
+            <File>
+              <FileName>OLED.C</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\OLED.C</FilePath>
+            </File>
+            <File>
+              <FileName>LCD_Font.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\LCD_Font.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

@@ -22,7 +22,10 @@ void Pag_download_PC()
 	if( if_Form_Load() )
 	{
 		Debug_SendString("Pag_download_PC\r\n");
-
+		
+		LCD_Clrear (0x00);  // 全屏填充 0x00
+		LCD_P6x8Str(0, 0, "download_PC");
+		
 //		HT1632C_text("Updt");
 
 		percent = 0;
@@ -46,9 +49,9 @@ void Pag_download_PC()
 
 			PagMge.time_jump = GetTime_100ms() + 20*10;	// 无操作跳转时间
 
-//			// 显示进度
-//			uint8_t percent_str[16];
-//			sprintf(percent_str, "%d%%", percent / 10);
+			// 显示进度
+			LCD_P6x8Str(0, 0, "%");
+			LCD_IntNum6x8(0, 0, 3, 99);
 
 		}
 

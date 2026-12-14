@@ -54,6 +54,8 @@ int main(void)
 	TIM2_Int_Init(100, 7199);		// 定时器2，任务组10ms中断，100,7199
 	key_Init ();
 	
+	LCD_Init();
+	
 	Com_B_Init();
 	Com_Init();
 	
@@ -63,7 +65,7 @@ int main(void)
 	// 调试某个功能，不用请屏蔽
 //	test();
 	
-	Watchdog_Init(4, 4000);			// 时间 = ((4*2^4)*4000)/40 = 6400ms
+//	Watchdog_Init(4, 4000);			// 时间 = ((4*2^4)*4000)/40 = 6400ms
 	
 	while(1)
 	{

@@ -85,5 +85,15 @@ uint8_t IAP_check_firmware (void)
  ***********************************************************************/
 void RCC_All_Disable (void)
 {
+	USART_ITConfig(USART1, USART_IT_RXNE, DISABLE);				// 开启中断
+    USART_Cmd(USART1, DISABLE);                    				// 使能串口 
+	
+	USART_ITConfig(USART3, USART_IT_RXNE, DISABLE);				// 开启中断
+    USART_Cmd(USART3, DISABLE);                    				// 使能串口 
 
+	TIM_ITConfig(TIM2, TIM_IT_Update, DISABLE); 		//使能指定的TIM2中断,允许更新中断
+	TIM_Cmd(TIM2, DISABLE);  //使能TIMx外设
+
+	TIM_ITConfig(TIM3, TIM_IT_Update, DISABLE); 		//使能指定的TIM2中断,允许更新中断
+	TIM_Cmd(TIM3, DISABLE);  //使能TIMx外设
 }

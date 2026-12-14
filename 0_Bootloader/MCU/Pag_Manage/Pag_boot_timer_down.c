@@ -15,7 +15,10 @@ void Pag_boot_timer_down(void)
 	if( if_Form_Load() )
 	{
 		Debug_SendString("Pag_boot_timer_down\r\n");
-
+		
+//		LCD_Clrear (0x00);  // 全屏填充 0x00
+//		LCD_P6x8Str(0, 7, "boot_timer_down");
+		
 		// 校验固件CRC
 		uint8_t res = IAP_check_firmware ();
 		if( 0 != res )

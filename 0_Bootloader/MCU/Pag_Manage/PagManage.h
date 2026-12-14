@@ -11,6 +11,7 @@
 #include "usart.h"
 #include "timer.h"
 #include "key.h"
+#include "oled.h"
 
 #include "Iap_Upgrade.h"
 #include "Com_B_Server.h"

@@ -13,6 +13,9 @@ void Pag_desktop(void)
 	if( if_Form_Load() )
 	{
 		Debug_SendString("Pag_desktop\r\n");
+		
+		LCD_Clrear (0x00);  // 全屏填充 0x00
+		LCD_P6x8Str(0, 0, "desktop");
 
 		PagMge.time_refresh = GetTime_100ms() + 9;
 		PagMge.time_jump = GetTime_100ms() + 60*10;	// 无操作跳转时间

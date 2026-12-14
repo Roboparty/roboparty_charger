@@ -6,12 +6,14 @@
 #include "string.h"
 
 #include "sys.h"
-#include "key.h"
 #include "delay.h"
 #include "usart.h"
 #include "timer.h"
 #include "iap.h"
 #include "Watchdog.h"
+
+#include "key.h"
+#include "OLED.h"
 
 #include "Com_Server.h"
 #include "Com_B_Server.h"
