@@ -29,12 +29,10 @@ using ZXing.Common;
 using ZXing.QrCode;
 using static 移动机器人上位机.COM_B;
 using static 移动机器人上位机.CRC;
-using static 移动机器人上位机.Filter;
 using QRCoder;
 using AForge.Controls;
 using ScottPlot;
 using ScottPlot.Plottables;
-using static 移动机器人上位机.OID_jigsaw;
 using AForge.Video.DirectShow;
 
 namespace 移动机器人上位机
@@ -225,19 +223,14 @@ namespace 移动机器人上位机
             if (boot_run != null)
             {
                 // 工具
-                if (boot_run.IndexOf("机器人工厂模式") >= 0) 机器人工厂测试ToolStripMenuItem_Click(null, null);
-
                 if (boot_run.IndexOf("通信协议分析") >= 0) 通信协议分析助手ToolStripMenuItem_Click(null, null);
-                if (boot_run.IndexOf("PID调试助手") >= 0) 调试助手PIDPToolStripMenuItem_Click(null, null);
 
                 // 固件升级
                 if (boot_run.IndexOf("机器人固件升级") >= 0) 机器人固件升级ToolStripMenuItem_Click(null, null);
-                if (boot_run.IndexOf("备份固件升级") >= 0) 机器人备份固件升级ToolStripMenuItem_Click(null, null);
                 if (boot_run.IndexOf("Bootloader升级") >= 0) bootloader升级LToolStripMenuItem_Click(null, null);
 
                 // 编程
                 if (boot_run.IndexOf("C语言编程") >= 0) c语言编程CToolStripMenuItem_Click(null, null);
-                if (boot_run.IndexOf("OTA编程") >= 0) 模拟OTA协议ToolStripMenuItem_Click(null, null);
             }
 
             init_串口插拔检测();
@@ -752,28 +745,6 @@ namespace 移动机器人上位机
             w.Show();
         }
 
-        private void 模拟OTA协议ToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            // 打开窗口
-            Form_Prog_c_lang_OTA w = new Form_Prog_c_lang_OTA();
-            w.Show();
-
-        }
-
-        Form_Factory_Pubbo wForm_Factory_Pubbo;
-        private void 机器人工厂测试ToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            // 只允许打开一个窗口
-            if (wForm_Factory_Pubbo == null || wForm_Factory_Pubbo.IsDisposed)
-            {
-                wForm_Factory_Pubbo = new Form_Factory_Pubbo();
-                wForm_Factory_Pubbo.Show();
-            }
-            else
-            {
-                wForm_Factory_Pubbo.Activate();
-            }
-        }
 
         private void 通信协议分析助手ToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -782,32 +753,6 @@ namespace 移动机器人上位机
             w.Show();
         }
 
-        private void 汉字内码转换HToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            Form_HZ_hex form_HZ_Hex = new Form_HZ_hex();
-            form_HZ_Hex.Show();
-        }
-
-        private void 调试助手PIDPToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            // 打开窗口
-            Form_debug_PID w = new Form_debug_PID();
-            w.Show();
-        }
-
-        private void 固件加密工具EToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            // 打开窗口
-            Form_tool_固件加密 w = new Form_tool_固件加密();
-            w.Show();
-        }
-
-        private void 文本加密MToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            // 打开窗口
-            Form_tool_文本加密 w = new Form_tool_文本加密();
-            w.Show();
-        }
 
         private void 机器人固件升级ToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -816,12 +761,6 @@ namespace 移动机器人上位机
             w.Show();
         }
 
-        private void 机器人备份固件升级ToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            // 打开窗口
-            Form_Upgrade_Robot_bk w = new Form_Upgrade_Robot_bk();
-            w.Show();
-        }
 
         private void bootloader升级LToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -861,15 +800,6 @@ namespace 移动机器人上位机
             {
                 e.Cancel = true;  //取消。返回窗体
             }
-        }
-
-
-        /* 测试功能 */
-        private void pictureBox_demo_Click(object sender, EventArgs e)
-        {
-            Bitmap b = new Bitmap(pictureBox_demo.Image);
-            b.RotateFlip(RotateFlipType.Rotate90FlipXY);//旋转90度
-            pictureBox_demo.Image = b;
         }
 
         private void Form_main_SizeChanged(object sender, EventArgs e)

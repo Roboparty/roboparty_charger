@@ -31,7 +31,6 @@
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form_main));
             groupBox3 = new GroupBox();
-            button_扫描串口 = new Button();
             label_com_sta = new Label();
             label4 = new Label();
             button_清空接收 = new Button();
@@ -66,19 +65,13 @@
             保存SToolStripMenuItem = new ToolStripMenuItem();
             退出QToolStripMenuItem = new ToolStripMenuItem();
             窗口WToolStripMenuItem = new ToolStripMenuItem();
-            机器人工厂测试ToolStripMenuItem = new ToolStripMenuItem();
             通信协议分析助手ToolStripMenuItem = new ToolStripMenuItem();
-            汉字内码转换HToolStripMenuItem = new ToolStripMenuItem();
             调试助手PIDPToolStripMenuItem = new ToolStripMenuItem();
-            固件加密工具EToolStripMenuItem = new ToolStripMenuItem();
-            文本加密MToolStripMenuItem = new ToolStripMenuItem();
             固件升级GToolStripMenuItem = new ToolStripMenuItem();
             机器人固件升级ToolStripMenuItem = new ToolStripMenuItem();
-            机器人备份固件升级ToolStripMenuItem = new ToolStripMenuItem();
             bootloader升级LToolStripMenuItem = new ToolStripMenuItem();
             编程工具BToolStripMenuItem = new ToolStripMenuItem();
             c语言编程CToolStripMenuItem = new ToolStripMenuItem();
-            模拟OTA协议ToolStripMenuItem = new ToolStripMenuItem();
             设置SToolStripMenuItem = new ToolStripMenuItem();
             默认启动项设置ToolStripMenuItem = new ToolStripMenuItem();
             调试DToolStripMenuItem = new ToolStripMenuItem();
@@ -87,22 +80,16 @@
             帮助HToolStripMenuItem = new ToolStripMenuItem();
             关于AToolStripMenuItem = new ToolStripMenuItem();
             tabPage_主机调试 = new TabPage();
-            groupBox_cmd_program = new GroupBox();
-            pictureBox_demo = new PictureBox();
             TabCont = new TabControl();
             timer_com_open = new System.Windows.Forms.Timer(components);
             groupBox3.SuspendLayout();
             statusStrip.SuspendLayout();
             menuStrip.SuspendLayout();
-            tabPage_主机调试.SuspendLayout();
-            groupBox_cmd_program.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox_demo).BeginInit();
             TabCont.SuspendLayout();
             SuspendLayout();
             // 
             // groupBox3
             // 
-            groupBox3.Controls.Add(button_扫描串口);
             groupBox3.Controls.Add(label_com_sta);
             groupBox3.Controls.Add(label4);
             groupBox3.Controls.Add(button_清空接收);
@@ -125,17 +112,6 @@
             groupBox3.TabStop = false;
             groupBox3.Text = "串口";
             groupBox3.Enter += groupBox3_Enter;
-            // 
-            // button_扫描串口
-            // 
-            button_扫描串口.Location = new Point(22, 130);
-            button_扫描串口.Margin = new Padding(6, 5, 6, 5);
-            button_扫描串口.Name = "button_扫描串口";
-            button_扫描串口.Size = new Size(186, 41);
-            button_扫描串口.TabIndex = 15;
-            button_扫描串口.Text = "扫描串口";
-            button_扫描串口.UseVisualStyleBackColor = true;
-            button_扫描串口.Click += button_扫描串口_Click;
             // 
             // label_com_sta
             // 
@@ -224,10 +200,10 @@
             // 
             // button_重启串口
             // 
-            button_重启串口.Location = new Point(219, 130);
+            button_重启串口.Location = new Point(50, 130);
             button_重启串口.Margin = new Padding(6, 5, 6, 5);
             button_重启串口.Name = "button_重启串口";
-            button_重启串口.Size = new Size(186, 41);
+            button_重启串口.Size = new Size(320, 41);
             button_重启串口.TabIndex = 9;
             button_重启串口.Text = "打开串口";
             button_重启串口.UseVisualStyleBackColor = true;
@@ -278,7 +254,7 @@
             statusStrip.Location = new Point(0, 969);
             statusStrip.Name = "statusStrip";
             statusStrip.Padding = new Padding(2, 0, 26, 0);
-            statusStrip.Size = new Size(2004, 37);
+            statusStrip.Size = new Size(1611, 37);
             statusStrip.TabIndex = 7;
             statusStrip.Text = "statusStrip1";
             // 
@@ -370,7 +346,7 @@
             menuStrip.Location = new Point(0, 0);
             menuStrip.Name = "menuStrip";
             menuStrip.Padding = new Padding(11, 3, 0, 3);
-            menuStrip.Size = new Size(2004, 38);
+            menuStrip.Size = new Size(1611, 38);
             menuStrip.TabIndex = 8;
             menuStrip.Text = "menuStrip1";
             // 
@@ -409,17 +385,10 @@
             // 
             // 窗口WToolStripMenuItem
             // 
-            窗口WToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 机器人工厂测试ToolStripMenuItem, 通信协议分析助手ToolStripMenuItem, 汉字内码转换HToolStripMenuItem, 调试助手PIDPToolStripMenuItem, 固件加密工具EToolStripMenuItem, 文本加密MToolStripMenuItem });
+            窗口WToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 通信协议分析助手ToolStripMenuItem, 调试助手PIDPToolStripMenuItem });
             窗口WToolStripMenuItem.Name = "窗口WToolStripMenuItem";
             窗口WToolStripMenuItem.Size = new Size(107, 32);
             窗口WToolStripMenuItem.Text = "工具(&W)";
-            // 
-            // 机器人工厂测试ToolStripMenuItem
-            // 
-            机器人工厂测试ToolStripMenuItem.Name = "机器人工厂测试ToolStripMenuItem";
-            机器人工厂测试ToolStripMenuItem.Size = new Size(325, 40);
-            机器人工厂测试ToolStripMenuItem.Text = "Pubbo工厂测试(&B)";
-            机器人工厂测试ToolStripMenuItem.Click += 机器人工厂测试ToolStripMenuItem_Click;
             // 
             // 通信协议分析助手ToolStripMenuItem
             // 
@@ -428,37 +397,15 @@
             通信协议分析助手ToolStripMenuItem.Text = "通信协议分析助手(&C)";
             通信协议分析助手ToolStripMenuItem.Click += 通信协议分析助手ToolStripMenuItem_Click;
             // 
-            // 汉字内码转换HToolStripMenuItem
-            // 
-            汉字内码转换HToolStripMenuItem.Name = "汉字内码转换HToolStripMenuItem";
-            汉字内码转换HToolStripMenuItem.Size = new Size(325, 40);
-            汉字内码转换HToolStripMenuItem.Text = "汉字内码转换(&H)";
-            汉字内码转换HToolStripMenuItem.Click += 汉字内码转换HToolStripMenuItem_Click;
-            // 
             // 调试助手PIDPToolStripMenuItem
             // 
             调试助手PIDPToolStripMenuItem.Name = "调试助手PIDPToolStripMenuItem";
             调试助手PIDPToolStripMenuItem.Size = new Size(325, 40);
             调试助手PIDPToolStripMenuItem.Text = "调试助手PID(&P)";
-            调试助手PIDPToolStripMenuItem.Click += 调试助手PIDPToolStripMenuItem_Click;
-            // 
-            // 固件加密工具EToolStripMenuItem
-            // 
-            固件加密工具EToolStripMenuItem.Name = "固件加密工具EToolStripMenuItem";
-            固件加密工具EToolStripMenuItem.Size = new Size(325, 40);
-            固件加密工具EToolStripMenuItem.Text = "固件加密工具(&E)";
-            固件加密工具EToolStripMenuItem.Click += 固件加密工具EToolStripMenuItem_Click;
-            // 
-            // 文本加密MToolStripMenuItem
-            // 
-            文本加密MToolStripMenuItem.Name = "文本加密MToolStripMenuItem";
-            文本加密MToolStripMenuItem.Size = new Size(325, 40);
-            文本加密MToolStripMenuItem.Text = "文本加密(&M)";
-            文本加密MToolStripMenuItem.Click += 文本加密MToolStripMenuItem_Click;
             // 
             // 固件升级GToolStripMenuItem
             // 
-            固件升级GToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 机器人固件升级ToolStripMenuItem, 机器人备份固件升级ToolStripMenuItem, bootloader升级LToolStripMenuItem });
+            固件升级GToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 机器人固件升级ToolStripMenuItem, bootloader升级LToolStripMenuItem });
             固件升级GToolStripMenuItem.Name = "固件升级GToolStripMenuItem";
             固件升级GToolStripMenuItem.Size = new Size(144, 32);
             固件升级GToolStripMenuItem.Text = "固件升级(&G)";
@@ -466,27 +413,20 @@
             // 机器人固件升级ToolStripMenuItem
             // 
             机器人固件升级ToolStripMenuItem.Name = "机器人固件升级ToolStripMenuItem";
-            机器人固件升级ToolStripMenuItem.Size = new Size(345, 40);
+            机器人固件升级ToolStripMenuItem.Size = new Size(307, 40);
             机器人固件升级ToolStripMenuItem.Text = "机器人固件升级(&G)";
             机器人固件升级ToolStripMenuItem.Click += 机器人固件升级ToolStripMenuItem_Click;
-            // 
-            // 机器人备份固件升级ToolStripMenuItem
-            // 
-            机器人备份固件升级ToolStripMenuItem.Name = "机器人备份固件升级ToolStripMenuItem";
-            机器人备份固件升级ToolStripMenuItem.Size = new Size(345, 40);
-            机器人备份固件升级ToolStripMenuItem.Text = "机器人备份固件升级(&B)";
-            机器人备份固件升级ToolStripMenuItem.Click += 机器人备份固件升级ToolStripMenuItem_Click;
             // 
             // bootloader升级LToolStripMenuItem
             // 
             bootloader升级LToolStripMenuItem.Name = "bootloader升级LToolStripMenuItem";
-            bootloader升级LToolStripMenuItem.Size = new Size(345, 40);
+            bootloader升级LToolStripMenuItem.Size = new Size(307, 40);
             bootloader升级LToolStripMenuItem.Text = "Bootloader升级(&L)";
             bootloader升级LToolStripMenuItem.Click += bootloader升级LToolStripMenuItem_Click;
             // 
             // 编程工具BToolStripMenuItem
             // 
-            编程工具BToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { c语言编程CToolStripMenuItem, 模拟OTA协议ToolStripMenuItem });
+            编程工具BToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { c语言编程CToolStripMenuItem });
             编程工具BToolStripMenuItem.Name = "编程工具BToolStripMenuItem";
             编程工具BToolStripMenuItem.Size = new Size(141, 32);
             编程工具BToolStripMenuItem.Text = "编程工具(&B)";
@@ -494,16 +434,9 @@
             // c语言编程CToolStripMenuItem
             // 
             c语言编程CToolStripMenuItem.Name = "c语言编程CToolStripMenuItem";
-            c语言编程CToolStripMenuItem.Size = new Size(330, 40);
+            c语言编程CToolStripMenuItem.Size = new Size(255, 40);
             c语言编程CToolStripMenuItem.Text = "C语言编程(&C)";
             c语言编程CToolStripMenuItem.Click += c语言编程CToolStripMenuItem_Click;
-            // 
-            // 模拟OTA协议ToolStripMenuItem
-            // 
-            模拟OTA协议ToolStripMenuItem.Name = "模拟OTA协议ToolStripMenuItem";
-            模拟OTA协议ToolStripMenuItem.Size = new Size(330, 40);
-            模拟OTA协议ToolStripMenuItem.Text = "模拟OTA协议编程(&O)";
-            模拟OTA协议ToolStripMenuItem.Click += 模拟OTA协议ToolStripMenuItem_Click;
             // 
             // 设置SToolStripMenuItem
             // 
@@ -556,37 +489,14 @@
             // 
             // tabPage_主机调试
             // 
-            tabPage_主机调试.Controls.Add(groupBox_cmd_program);
             tabPage_主机调试.Location = new Point(4, 37);
             tabPage_主机调试.Margin = new Padding(6, 5, 6, 5);
             tabPage_主机调试.Name = "tabPage_主机调试";
             tabPage_主机调试.Padding = new Padding(6, 5, 6, 5);
             tabPage_主机调试.Size = new Size(1138, 860);
             tabPage_主机调试.TabIndex = 0;
-            tabPage_主机调试.Text = "主机调试";
+            tabPage_主机调试.Text = "固件升级";
             tabPage_主机调试.UseVisualStyleBackColor = true;
-            // 
-            // groupBox_cmd_program
-            // 
-            groupBox_cmd_program.Controls.Add(pictureBox_demo);
-            groupBox_cmd_program.Location = new Point(11, 10);
-            groupBox_cmd_program.Margin = new Padding(6, 5, 6, 5);
-            groupBox_cmd_program.Name = "groupBox_cmd_program";
-            groupBox_cmd_program.Padding = new Padding(6, 5, 6, 5);
-            groupBox_cmd_program.Size = new Size(1109, 832);
-            groupBox_cmd_program.TabIndex = 4;
-            groupBox_cmd_program.TabStop = false;
-            groupBox_cmd_program.Text = "指令";
-            // 
-            // pictureBox_demo
-            // 
-            pictureBox_demo.Location = new Point(662, 503);
-            pictureBox_demo.Margin = new Padding(6, 5, 6, 5);
-            pictureBox_demo.Name = "pictureBox_demo";
-            pictureBox_demo.Size = new Size(310, 310);
-            pictureBox_demo.TabIndex = 52;
-            pictureBox_demo.TabStop = false;
-            pictureBox_demo.Click += pictureBox_demo_Click;
             // 
             // TabCont
             // 
@@ -609,7 +519,7 @@
             // 
             AutoScaleDimensions = new SizeF(13F, 28F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(2004, 1006);
+            ClientSize = new Size(1611, 1006);
             Controls.Add(TabCont);
             Controls.Add(statusStrip);
             Controls.Add(menuStrip);
@@ -629,9 +539,6 @@
             statusStrip.PerformLayout();
             menuStrip.ResumeLayout(false);
             menuStrip.PerformLayout();
-            tabPage_主机调试.ResumeLayout(false);
-            groupBox_cmd_program.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)pictureBox_demo).EndInit();
             TabCont.ResumeLayout(false);
             ResumeLayout(false);
             PerformLayout();
@@ -673,27 +580,19 @@
         private ToolStripMenuItem 固件升级GToolStripMenuItem;
         private ToolStripMenuItem 编程工具BToolStripMenuItem;
         private ToolStripMenuItem c语言编程CToolStripMenuItem;
-        private ToolStripMenuItem 模拟OTA协议ToolStripMenuItem;
         private ToolStripMenuItem 机器人固件升级ToolStripMenuItem;
-        private ToolStripMenuItem 机器人备份固件升级ToolStripMenuItem;
         private ToolStripMenuItem bootloader升级LToolStripMenuItem;
-        private ToolStripMenuItem 机器人工厂测试ToolStripMenuItem;
         private ToolStripMenuItem 通信协议分析助手ToolStripMenuItem;
         private ToolStripMenuItem 默认启动项设置ToolStripMenuItem;
-        private Button button_扫描串口;
         private TabPage tabPage_主机调试;
-        private GroupBox groupBox_cmd_program;
-        private PictureBox pictureBox_demo;
         private TabControl TabCont;
         private System.Windows.Forms.Timer timer_com_open;
         private ToolStripMenuItem 调试DToolStripMenuItem;
         private ToolStripMenuItem 折线图SToolStripMenuItem;
         private ToolStripMenuItem 文本框TToolStripMenuItem;
-        private ToolStripMenuItem 汉字内码转换HToolStripMenuItem;
         private ComboBox comboBox_set_start_up;
         private Button bt_set_start_up;
         private ToolStripMenuItem 调试助手PIDPToolStripMenuItem;
-        private ToolStripMenuItem 固件加密工具EToolStripMenuItem;
         private ToolStripStatusLabel toolStripStatusLabel2;
         private ToolStripStatusLabel toolStripStatusLabel3;
         private ToolStripStatusLabel tssLabel_Rx_count;
@@ -703,6 +602,5 @@
         private ToolStripStatusLabel toolStripStatusLabel6;
         private Label label29;
         private PictureBox pictureBox1;
-        private ToolStripMenuItem 文本加密MToolStripMenuItem;
     }
 }

@@ -12,7 +12,6 @@ using System.Threading.Tasks;
 using static OpenTK.Graphics.OpenGL.GL;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 using static 移动机器人上位机.COM_B;
-using static 移动机器人上位机.OID_jigsaw;
 
 namespace 移动机器人上位机
 {
@@ -1472,13 +1471,11 @@ End:
 
             // 点读笔
             public bool On_SIG;                             // 有信号
-            public OID_code_em OID_code; 					// 点读笔事件
             public int OID_seq;
 
             public int OID_Pos_X, OID_Pos_Y, OID_Pos_count;
             public int OID_Angle, OID_Angle_count;
 
-            public OID_Jigsaw_Enum OID_jigsaw;
 
             public bool OID_Fault;    // 传感器故障状态
 
@@ -1724,8 +1721,6 @@ End:
             temp_s32 = (Int32)(data[index++] << 24 | data[index++] << 16 | data[index++] << 8 | data[index++]);
 
             Sta_Robot_Pubbo_2.On_SIG = ((temp_s32 & BIT31) > 0) ? true : false;
-            Sta_Robot_Pubbo_2.OID_code = (OID_code_em)(temp_s32 & 0x7ffffff);
-            Sta_Robot_Pubbo_2.OID_seq = (temp_s32 >> 27) & 0x0F;
 
             // 41,42, 43,44 点读笔坐标, 45,流水号
             temp_s16 = (Int16)(data[index++] << 8 | data[index++]);
@@ -2068,8 +2063,6 @@ End:
             public imu_event_em imu_event;
             public int imu_event_count;		            // 陀螺仪事件
 
-            public OID_code_em OID_code; 					// 点读笔事件
-            public int OID_count;
 
             public int OID_Pos_X, OID_Pos_Y, OID_Pos_count;
             public int OID_Angle, OID_Angle_count;
@@ -2275,11 +2268,6 @@ End:
             /* 陀螺仪事件 */
             OID_Pen.imu_event = (imu_event_em)data[i++]; 
             OID_Pen.imu_event_count = data[i++];
-
-            /* 点读笔事件 */
-            temp_s32 = (Int32)(data[i++] << 16 | data[i++] << 8 | data[i++]);
-            OID_Pen.OID_code = (OID_code_em)temp_s32;
-            OID_Pen.OID_count = data[i++];
 
             /* 点读笔坐标 */
             temp_s16 = (Int16)(data[i++] << 8 | data[i++]);
