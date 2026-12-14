@@ -11,6 +11,11 @@
 #include "Com_Server.h"
 #include "Com_B_Send_fun.h"
 
+
+void lcd_progress_bar_init();
+void lcd_progress_bar_set(uint8_t num);
+
+
 /*****************************************************************************
 * 页面 模板
 *****************************************************************************/
@@ -24,7 +29,11 @@ void Pag_download_PC()
 		Debug_SendString("Pag_download_PC\r\n");
 		
 		LCD_Clrear (0x00);  // 全屏填充 0x00
-		LCD_GBK16 (0, 0, "Firmware Upgrade");
+		LCD_GBK16 (0, 0, "Upgrade");
+		LCD_GBK16 (120, 0, "%");
+		
+		// 进度条
+		lcd_progress_bar_init ();
 		
 //		HT1632C_text("Updt");
 
@@ -40,8 +49,8 @@ void Pag_download_PC()
 	/* 页面刷新 */
 	if( if_Data_Refresh() )
 	{
-		// 进度百分比
-		percent = 1000 * Com_B_Upgrade.HasRec / Com_B_Upgrade.Size;
+		// 进度千分比
+		percent = 100 * Com_B_Upgrade.HasRec / Com_B_Upgrade.Size;
 
 		if( percent_last != percent )
 		{
@@ -50,9 +59,8 @@ void Pag_download_PC()
 			PagMge.time_jump = GetTime_100ms() + 20*10;	// 无操作跳转时间
 
 			// 显示进度
-			LCD_P6x8Str(0, 0, "%");
-			LCD_IntNum6x8(0, 0, 3, 99);
-
+			LCD_IntNum(96, 0, HowMuchWidth(percent), percent);
+			lcd_progress_bar_set (percent);
 		}
 
 		//Debug_SendString(Com_B_pack.debug); Debug_SendString("\r\n");
@@ -92,6 +100,37 @@ void Pag_download_PC()
 	}
 }
 
+/******************************************
+* 显示进度条
+******************************************/
+void lcd_progress_bar_init()
+{
+	uint8_t x, y;
+	
+	y = 3;
+	LCD_Set_Address(12, y);
+	LCD_WrDat(0xff);
+	LCD_WrDat(0x81);
+	
+	for(x=0; x<100; x++)
+	{
+		LCD_WrDat(0x81);	
+	}
+	
+	LCD_WrDat(0x81);
+	LCD_WrDat(0xff);
+}
 
-
+void lcd_progress_bar_set(uint8_t num)
+{
+	uint8_t x, y;
+	
+	y = 3;
+	LCD_Set_Address(14, y);
+	
+	for(x=0; x<num; x++)
+	{
+		LCD_WrDat(0xbd);	// 1011 1101
+	}
+}
 
