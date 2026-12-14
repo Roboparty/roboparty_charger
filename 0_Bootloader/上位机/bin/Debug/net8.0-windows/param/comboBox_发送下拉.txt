@@ -1,4 +1,17 @@
-bootloader
+BOOT:1;
+ICTRL:50;
+CHG_EN:1;
+R:100;
+FAN:49;
+SAVE:1;
+SW_DATE:2026-12-14;
+CHRG_SN:ABC123456789012;
+CHRG_INFO:
+BAT_INST:
+IR_REC:
+BAT_SOC:
+BAT_SOH:
+
 if config
 factory_default
 ID_SET

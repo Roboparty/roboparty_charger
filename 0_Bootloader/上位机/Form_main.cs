@@ -244,7 +244,7 @@ namespace 移动机器人上位机
             }
 
             /* 右下角图标 */
-            pictureBox_demo.Image = System.Drawing.Image.FromFile("./image/充电logo.ico");
+            pictureBox_demo.Image = System.Drawing.Image.FromFile("./image/logo.ico");
             pictureBox_demo.SizeMode = PictureBoxSizeMode.StretchImage;
 
             ShowLog("欢迎使用");
@@ -1042,7 +1042,11 @@ namespace 移动机器人上位机
             //TextBox_升级日志_add("数据包数: " + p_count.ToString() + "\r\n");
             TextBox_日志_add("CRC     : " + crc.ToString() + "\r\n");
 
-#if ture
+            serialPort.Write("BOOT:1;");//往串口写数据
+            Thread.Sleep(200);
+
+            TextBox_日志_add("请复位设备后继续\r\n");
+
             /***************************************** 询问设备信息 *****************************************/
             Robot_Master_HardInfo = "";
             Send_arr_clean();
@@ -1062,7 +1066,6 @@ namespace 移动机器人上位机
             }
 
             TextBox_日志_add("设备信息: " + Robot_Master_HardInfo + "\r\n");
-#endif
 
             /***************************************** 传输的过程 *****************************************/
             /* 发送第1包，信息包 */

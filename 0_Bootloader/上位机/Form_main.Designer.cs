@@ -183,7 +183,7 @@
             textBox_发送.Name = "textBox_发送";
             textBox_发送.Size = new Size(390, 82);
             textBox_发送.TabIndex = 13;
-            textBox_发送.Text = "reset";
+            textBox_发送.Text = "BOOT:1;";
             // 
             // label3
             // 
@@ -354,7 +354,7 @@
             menuStrip.Location = new Point(0, 0);
             menuStrip.Name = "menuStrip";
             menuStrip.Padding = new Padding(11, 3, 0, 3);
-            menuStrip.Size = new Size(1459, 39);
+            menuStrip.Size = new Size(1459, 38);
             menuStrip.TabIndex = 8;
             menuStrip.Text = "menuStrip1";
             // 
@@ -362,7 +362,7 @@
             // 
             文件FToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 新建NToolStripMenuItem, 打开OToolStripMenuItem, 保存SToolStripMenuItem, 退出QToolStripMenuItem });
             文件FToolStripMenuItem.Name = "文件FToolStripMenuItem";
-            文件FToolStripMenuItem.Size = new Size(97, 33);
+            文件FToolStripMenuItem.Size = new Size(97, 32);
             文件FToolStripMenuItem.Text = "文件(&F)";
             // 
             // 新建NToolStripMenuItem
@@ -395,7 +395,7 @@
             // 
             窗口WToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 通信协议分析助手ToolStripMenuItem, 调试助手PIDPToolStripMenuItem });
             窗口WToolStripMenuItem.Name = "窗口WToolStripMenuItem";
-            窗口WToolStripMenuItem.Size = new Size(107, 33);
+            窗口WToolStripMenuItem.Size = new Size(107, 32);
             窗口WToolStripMenuItem.Text = "工具(&W)";
             // 
             // 通信协议分析助手ToolStripMenuItem
@@ -415,13 +415,13 @@
             // 
             固件升级GToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { bootloader升级LToolStripMenuItem });
             固件升级GToolStripMenuItem.Name = "固件升级GToolStripMenuItem";
-            固件升级GToolStripMenuItem.Size = new Size(144, 33);
+            固件升级GToolStripMenuItem.Size = new Size(144, 32);
             固件升级GToolStripMenuItem.Text = "固件升级(&G)";
             // 
             // bootloader升级LToolStripMenuItem
             // 
             bootloader升级LToolStripMenuItem.Name = "bootloader升级LToolStripMenuItem";
-            bootloader升级LToolStripMenuItem.Size = new Size(315, 40);
+            bootloader升级LToolStripMenuItem.Size = new Size(307, 40);
             bootloader升级LToolStripMenuItem.Text = "Bootloader升级(&L)";
             bootloader升级LToolStripMenuItem.Click += bootloader升级LToolStripMenuItem_Click;
             // 
@@ -429,7 +429,7 @@
             // 
             设置SToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 默认启动项设置ToolStripMenuItem });
             设置SToolStripMenuItem.Name = "设置SToolStripMenuItem";
-            设置SToolStripMenuItem.Size = new Size(98, 33);
+            设置SToolStripMenuItem.Size = new Size(98, 32);
             设置SToolStripMenuItem.Text = "设置(&S)";
             // 
             // 默认启动项设置ToolStripMenuItem
@@ -443,7 +443,7 @@
             // 
             调试DToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 文本框TToolStripMenuItem, 折线图SToolStripMenuItem });
             调试DToolStripMenuItem.Name = "调试DToolStripMenuItem";
-            调试DToolStripMenuItem.Size = new Size(102, 33);
+            调试DToolStripMenuItem.Size = new Size(102, 32);
             调试DToolStripMenuItem.Text = "调试(&D)";
             // 
             // 文本框TToolStripMenuItem
@@ -464,7 +464,7 @@
             // 
             帮助HToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { 关于AToolStripMenuItem });
             帮助HToolStripMenuItem.Name = "帮助HToolStripMenuItem";
-            帮助HToolStripMenuItem.Size = new Size(102, 33);
+            帮助HToolStripMenuItem.Size = new Size(102, 32);
             帮助HToolStripMenuItem.Text = "帮助(&H)";
             // 
             // 关于AToolStripMenuItem
