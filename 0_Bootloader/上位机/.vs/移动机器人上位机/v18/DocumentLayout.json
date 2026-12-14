@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A4D2BC1C-3B1C-4CBE-8D15-5889F51E1F64}|\u79FB\u52A8\u673A\u5668\u4EBA\u4E0A\u4F4D\u673A.csproj|d:\\rp1\\roboparty_charger\\0_bootloader\\\u4E0A\u4F4D\u673A\\form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{A4D2BC1C-3B1C-4CBE-8D15-5889F51E1F64}|\u79FB\u52A8\u673A\u5668\u4EBA\u4E0A\u4F4D\u673A.csproj|solutionrelative:form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A4D2BC1C-3B1C-4CBE-8D15-5889F51E1F64}|\u79FB\u52A8\u673A\u5668\u4EBA\u4E0A\u4F4D\u673A.csproj|d:\\rp1\\roboparty_charger\\0_bootloader\\\u4E0A\u4F4D\u673A\\class_com_b.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A4D2BC1C-3B1C-4CBE-8D15-5889F51E1F64}|\u79FB\u52A8\u673A\u5668\u4EBA\u4E0A\u4F4D\u673A.csproj|solutionrelative:class_com_b.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D2BC1C-3B1C-4CBE-8D15-5889F51E1F64}|\u79FB\u52A8\u673A\u5668\u4EBA\u4E0A\u4F4D\u673A.csproj|d:\\rp1\\roboparty_charger\\0_bootloader\\\u4E0A\u4F4D\u673A\\form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A4D2BC1C-3B1C-4CBE-8D15-5889F51E1F64}|\u79FB\u52A8\u673A\u5668\u4EBA\u4E0A\u4F4D\u673A.csproj|solutionrelative:form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A4D2BC1C-3B1C-4CBE-8D15-5889F51E1F64}|\u79FB\u52A8\u673A\u5668\u4EBA\u4E0A\u4F4D\u673A.csproj|d:\\rp1\\roboparty_charger\\0_bootloader\\\u4E0A\u4F4D\u673A\\form_main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,16 +22,16 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form_main.cs [\u8BBE\u8BA1]",
               "DocumentMoniker": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Form_main.cs",
               "RelativeDocumentMoniker": "Form_main.cs",
-              "ToolTip": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Form_main.cs [\u8BBE\u8BA1]*",
-              "RelativeToolTip": "Form_main.cs [\u8BBE\u8BA1]*",
+              "ToolTip": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Form_main.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Form_main.cs [\u8BBE\u8BA1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T02:09:40.901Z",
               "EditorCaption": " [\u8BBE\u8BA1]",
@@ -39,13 +39,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Class_COM_B.cs",
               "DocumentMoniker": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Class_COM_B.cs",
               "RelativeDocumentMoniker": "Class_COM_B.cs",
-              "ToolTip": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Class_COM_B.cs",
-              "RelativeToolTip": "Class_COM_B.cs",
-              "ViewState": "AgIAAM0IAAAAAAAAAAAQwN4IAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Class_COM_B.cs*",
+              "RelativeToolTip": "Class_COM_B.cs*",
+              "ViewState": "AgIAAGQEAAAAAAAAAAAgwCMEAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T02:03:53.628Z",
               "EditorCaption": "",
@@ -57,8 +57,8 @@
               "Title": "Form_main.cs",
               "DocumentMoniker": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Form_main.cs",
               "RelativeDocumentMoniker": "Form_main.cs",
-              "ToolTip": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Form_main.cs*",
-              "RelativeToolTip": "Form_main.cs*",
+              "ToolTip": "D:\\RP1\\roboparty_charger\\0_Bootloader\\\u4E0A\u4F4D\u673A\\Form_main.cs",
+              "RelativeToolTip": "Form_main.cs",
               "ViewState": "AgIAAMwBAAAAAAAAAAAmwOUBAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-11T09:41:27.573Z",
