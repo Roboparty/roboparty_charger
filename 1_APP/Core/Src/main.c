@@ -224,7 +224,7 @@ int main(void)
 //		printf("Flash Cfg\r\nB:%d;G:%d;R:%d;I_CTRL:%d", g_config.b, g_config.g, g_config.r, g_config.ictrl);
 	}
 	ApplyConfig();
-	HAL_Delay(1000);
+	HAL_Delay(10);
 	I2C_SOFT_INIT();
 	OLED_Init();
 //	OLED_Clear();
