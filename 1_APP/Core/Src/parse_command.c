@@ -16,6 +16,7 @@
 #include "spi.h"
 #include "tim.h"
 #include "usart.h"
+#include "Reset_RAM.h"
 
 void Flash_ErasePage(uint32_t PageAddress)
 {
@@ -103,6 +104,39 @@ void ApplyConfig(void)
                       g_config.chg_en ? GPIO_PIN_SET : GPIO_PIN_RESET);
 }
 
+/***********************************************************************
+ * 安全停机：关闭充电使能、电流给定、风扇，避免带载硬切与升级期间误动作
+ ***********************************************************************/
+static void SafeShutdownBeforeReset(void)
+{
+    g_config.chg_en = 0;
+    g_config.ictrl  = 0;
+    g_config.fan    = 0;
+    ApplyConfig();          /* PB3 拉低、TIM2_CH4 与 TIM1_CH1 占空比归零 */
+    HAL_Delay(20);          /* 留时间让升压级与风扇完全泄放 */
+}
+
+/***********************************************************************
+ * 进入 Bootloader：置 RAM 标志 + 软复位
+ * 标志地址 0x20004C00（Reset_RAM_ADDR），APP 与 Bootloader 共用同一份
+ * Reset_RAM.h/.c。Bootloader 启动后 Reset_RAM_check() 通过则按
+ * next_boot_Upgrade 分发到 Pag_download_PC（固件升级页）。
+ * 本函数不返回。
+ ***********************************************************************/
+static void EnterBootloader(void)
+{
+    SafeShutdownBeforeReset();
+
+    printf(CMD_BOOT_ACK);           /* fputc -> HAL_UART_Transmit 阻塞发送，返回即已发完 */
+    HAL_Delay(20);
+
+    Reset_RAM_set(next_boot_Upgrade, 0, 0);
+    HAL_Delay(5);
+
+    __disable_irq();                /* 防止复位前最后几个中断改写状态 */
+    NVIC_SystemReset();
+}
+
 void parse_command(const uint8_t *cmd, uint16_t len)
 {
     const uint8_t *p = cmd;
@@ -148,6 +182,19 @@ void parse_command(const uint8_t *cmd, uint16_t len)
             UpdateConfigFromCommand(cmd_name, value);
             ApplyConfig();
             valid = 1;
+        }
+        else if (strcmp(cmd_name, CMD_BOOT) == 0)
+        {
+            value = atoi(data_str);
+            if (value == 1)
+            {
+                EnterBootloader();      /* 置标志 + 软复位，不返回 */
+                return;                 /* 编译器兜底：正常不会执行到这里 */
+            }
+            else
+            {
+                printf(CMD_BOOT_ERR);   /* BOOT 只接受 1 */
+            }
         }
         else if (strcmp(cmd_name, "SAVE") == 0)
         {

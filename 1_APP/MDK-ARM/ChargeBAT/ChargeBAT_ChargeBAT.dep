@@ -38,7 +38,7 @@ I (..\Core\Inc\i2c_soft.h)(0x6B18FD6C)
 I (..\Core\Inc\ch224.h)(0x6B18FD6C)
 I (..\Core\Inc\oled.h)(0x6B18FD6C)
 I (..\Core\Inc\tmp100.h)(0x6B18FD6C)
-I (..\Core\Inc\parse_command.h)(0x6B18FD6C)
+I (..\Core\Inc\parse_command.h)(0x6B1F9662)
 I (..\Core\Inc\key.h)(0x6B18FD6C)
 I (..\Core\Inc\tws_bms.h)(0x6B18FD6C)
 I (..\Core\Inc\spi_flash_w25q128.h)(0x6B18FD6C)
@@ -248,7 +248,7 @@ I (..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim_ex.h)(0x6B18FD6C)
 I (..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_uart.h)(0x6B18FD6C)
 I (..\Core\Inc\i2c_soft.h)(0x6B18FD6C)
 I (..\Core\Inc\gpio.h)(0x6B18FD6C)
-F (..\Core\Src\parse_command.c)(0x6B18FD6C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O2 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc -I ../Iap_Upgrade-I./RTE/_ChargeBAT-I"D:/Program Files/keil_v5/ARM/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include"-I"D:/Program Files/keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/1.1.0/Device/Include"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o chargebat/parse_command.o -MMD)
+F (..\Core\Src\parse_command.c)(0x6B1F9670)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O2 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc -I ../Iap_Upgrade-I./RTE/_ChargeBAT-I"D:/Program Files/keil_v5/ARM/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include"-I"D:/Program Files/keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/1.1.0/Device/Include"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o chargebat/parse_command.o -MMD)
 I (..\Core\Inc\main.h)(0x6B1A1DD6)
 I (..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h)(0x6B18FD6C)
 I (..\Core\Inc\stm32f1xx_hal_conf.h)(0x6B18FD6C)
@@ -275,11 +275,12 @@ I (..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_spi.h)(0x6B18FD6C)
 I (..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim.h)(0x6B18FD6C)
 I (..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim_ex.h)(0x6B18FD6C)
 I (..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_uart.h)(0x6B18FD6C)
-I (..\Core\Inc\parse_command.h)(0x6B18FD6C)
+I (..\Core\Inc\parse_command.h)(0x6B1F9662)
 I (..\Core\Inc\dma.h)(0x6B18FD6C)
 I (..\Core\Inc\spi.h)(0x6B18FD6C)
 I (..\Core\Inc\tim.h)(0x6B18FD6C)
 I (..\Core\Inc\usart.h)(0x6B18FD6C)
+I (..\Iap_Upgrade\Reset_RAM.h)(0x6B1BACC9)
 F (..\Core\Src\key.c)(0x6B18FD6C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m3 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O2 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc -I ../Iap_Upgrade-I./RTE/_ChargeBAT-I"D:/Program Files/keil_v5/ARM/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include"-I"D:/Program Files/keil_v5/ARM/Packs/Keil/STM32F1xx_DFP/1.1.0/Device/Include"-D__UVISION_VERSION="543" -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o chargebat/key.o -MMD)
 I (..\Core\Inc\key.h)(0x6B18FD6C)
 I (..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h)(0x6B18FD6C)
