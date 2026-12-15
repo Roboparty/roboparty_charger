@@ -18,8 +18,8 @@
 #include <stdio.h>
 #include <string.h>
 
-#define Boot_Version				202507031 // 保存的参数版本，当版本号改变后，会恢复出厂设置
-#define Boot_Version_text			"0.1.3"
+#define Boot_Version				20261215 // 保存的参数版本，当版本号改变后，会恢复出厂设置
+#define Boot_Version_text			"1.0.0"
 
 Boot_Cfg_t Boot_Cfg;
 
