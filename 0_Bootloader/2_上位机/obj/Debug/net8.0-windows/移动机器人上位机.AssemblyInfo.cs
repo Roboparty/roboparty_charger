@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("移动机器人上位机")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f08a7696fdd6a7ad1a496c70207b497f3ff5689")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e65a10910e2d8a784a15510cc1eb59b501bfd69d")]
 [assembly: System.Reflection.AssemblyProductAttribute("移动机器人上位机")]
 [assembly: System.Reflection.AssemblyTitleAttribute("移动机器人上位机")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
