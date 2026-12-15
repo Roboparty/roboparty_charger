@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj": {}
+    "D:\\RP1\\roboparty_charger\\0_Bootloader\\2_上位机\\移动机器人上位机.csproj": {}
   },
   "projects": {
-    "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj": {
+    "D:\\RP1\\roboparty_charger\\0_Bootloader\\2_上位机\\移动机器人上位机.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
+        "projectUniqueName": "D:\\RP1\\roboparty_charger\\0_Bootloader\\2_上位机\\移动机器人上位机.csproj",
         "projectName": "移动机器人上位机",
-        "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\移动机器人上位机.csproj",
+        "projectPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\2_上位机\\移动机器人上位机.csproj",
         "packagesPath": "C:\\Users\\xxing\\.nuget\\packages\\",
-        "outputPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\上位机\\obj\\",
+        "outputPath": "D:\\RP1\\roboparty_charger\\0_Bootloader\\2_上位机\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\xxing\\AppData\\Roaming\\NuGet\\NuGet.Config",

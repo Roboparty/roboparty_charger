@@ -1,5 +1,4 @@
-﻿using Emgu.CV.Flann;
-using Microsoft.VisualBasic.Logging;
+﻿using Microsoft.VisualBasic.Logging;
 using OpenCL.Net;
 using ScottPlot.Colormaps;
 using System;

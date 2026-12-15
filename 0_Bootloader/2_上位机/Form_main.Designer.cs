@@ -618,7 +618,7 @@
             Margin = new Padding(6, 5, 6, 5);
             Name = "Form_main";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "萝博RP1充电座上位机";
+            Text = "萝博RP1充电座上位机  V1.0";
             FormClosing += Form1_FormClosing;
             Load += Form1_Load;
             SizeChanged += Form_main_SizeChanged;

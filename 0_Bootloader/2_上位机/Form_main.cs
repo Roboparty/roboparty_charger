@@ -1,4 +1,3 @@
-using AForge.Imaging.Filters;
 using Microsoft.VisualBasic;
 using Microsoft.Win32;
 using System;
@@ -24,16 +23,10 @@ using static System.Runtime.CompilerServices.RuntimeHelpers;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.TaskbarClock;
-using ZXing;
-using ZXing.Common;
-using ZXing.QrCode;
 using static 移动机器人上位机.COM_B;
 using static 移动机器人上位机.CRC;
-using QRCoder;
-using AForge.Controls;
 using ScottPlot;
 using ScottPlot.Plottables;
-using AForge.Video.DirectShow;
 
 namespace 移动机器人上位机
 {
