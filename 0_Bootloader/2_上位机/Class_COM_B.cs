@@ -908,13 +908,13 @@ End:
                     HardInfo = System.Text.Encoding.Default.GetString(data_use);
                     Robot_Master_HardInfo = HardInfo;
                     Extract_FW_Version(HardInfo);
-                    Form_main.form_main.textBox_接收_add("机器人信息: " + HardInfo + "\r\n");
+                    Form_main.form_main.textBox_接收_add("设备信息: " + HardInfo + "\r\n");
                     break;
 
                 case Role_em.Role_Screen:
                     HardInfo = System.Text.Encoding.Default.GetString(data_use);
                     Screen_HardInfo       = HardInfo;
-                    Form_main.form_main.textBox_接收_add("Emoji屏信息: " + HardInfo + "\r\n");
+                    Form_main.form_main.textBox_接收_add("屏信息: " + HardInfo + "\r\n");
                     break;
 
                 case Role_em.Role_Remote_2: ; break;

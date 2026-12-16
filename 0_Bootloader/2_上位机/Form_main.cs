@@ -879,7 +879,6 @@ namespace 移动机器人上位机
 
         private void bt_选择升级文件_Click(object sender, EventArgs e)
         {
-
             OpenFileDialog OFD = new OpenFileDialog();
             OFD.InitialDirectory = Environment.CurrentDirectory + "\\BinRobot";
             OFD.Filter = "固件(*.bin)|*.bin|所有文件(*.*)|*.*";

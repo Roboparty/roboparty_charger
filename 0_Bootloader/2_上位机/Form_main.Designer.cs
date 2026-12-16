@@ -87,13 +87,16 @@
             bt_选择升级文件 = new Button();
             bt_升级 = new Button();
             TabCont = new TabControl();
+            tabPage1 = new TabPage();
             timer_com_open = new System.Windows.Forms.Timer(components);
+            label7 = new Label();
             groupBox3.SuspendLayout();
             statusStrip.SuspendLayout();
             menuStrip.SuspendLayout();
             tabPage_主机调试.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox_demo).BeginInit();
             TabCont.SuspendLayout();
+            tabPage1.SuspendLayout();
             SuspendLayout();
             // 
             // groupBox3
@@ -491,7 +494,7 @@
             tabPage_主机调试.Padding = new Padding(6, 5, 6, 5);
             tabPage_主机调试.Size = new Size(972, 860);
             tabPage_主机调试.TabIndex = 0;
-            tabPage_主机调试.Text = "固件升级";
+            tabPage_主机调试.Text = " 充电座固件升级 ";
             tabPage_主机调试.UseVisualStyleBackColor = true;
             tabPage_主机调试.Click += tabPage_主机调试_Click;
             // 
@@ -590,6 +593,7 @@
             // TabCont
             // 
             TabCont.Controls.Add(tabPage_主机调试);
+            TabCont.Controls.Add(tabPage1);
             TabCont.Location = new Point(457, 56);
             TabCont.Margin = new Padding(6, 5, 6, 5);
             TabCont.Name = "TabCont";
@@ -598,11 +602,32 @@
             TabCont.TabIndex = 10;
             TabCont.SelectedIndexChanged += TabCont_SelectedIndexChanged;
             // 
+            // tabPage1
+            // 
+            tabPage1.Controls.Add(label7);
+            tabPage1.Location = new Point(4, 37);
+            tabPage1.Name = "tabPage1";
+            tabPage1.Size = new Size(972, 860);
+            tabPage1.TabIndex = 1;
+            tabPage1.Text = " BMS固件升级 ";
+            tabPage1.UseVisualStyleBackColor = true;
+            // 
             // timer_com_open
             // 
             timer_com_open.Enabled = true;
             timer_com_open.Interval = 1000;
             timer_com_open.Tick += timer_com_open_Tick;
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Font = new Font("Microsoft YaHei UI", 24F, FontStyle.Regular, GraphicsUnit.Point, 134);
+            label7.Location = new Point(370, 409);
+            label7.Margin = new Padding(6, 0, 6, 0);
+            label7.Name = "label7";
+            label7.Size = new Size(200, 75);
+            label7.TabIndex = 64;
+            label7.Text = "未完成";
             // 
             // Form_main
             // 
@@ -632,6 +657,8 @@
             tabPage_主机调试.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox_demo).EndInit();
             TabCont.ResumeLayout(false);
+            tabPage1.ResumeLayout(false);
+            tabPage1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -700,5 +727,7 @@
         private Label label6;
         private Button bt_选择升级文件;
         private Button bt_升级;
+        private TabPage tabPage1;
+        private Label label7;
     }
 }
